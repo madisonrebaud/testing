@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paws for Perspective | Animal Species & Pronouns</title>
+<script src="https://cdn.jsdelivr.net/npm/vis-network@9.1.9/dist/vis-network.min.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#fff;color:#263238}main{max-width:1100px;margin:0 auto;padding:14px}h1{font-size:clamp(18px,2.5vw,25px);margin:2px 0 5px;color:#203f36}.sub{color:#61716f;font-size:13px;line-height:1.5;margin:0 0 12px}.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}button{background:#fff;border:1px solid #c7d4d1;border-radius:7px;padding:8px 11px;font:inherit;font-size:13px;cursor:pointer;color:#24453b}button:hover,button:focus-visible{background:#edf7f3;outline:2px solid #89bdab;outline-offset:1px}.legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-left:auto;font-size:12px;color:#576763}.dot{display:inline-block;height:11px;width:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}.panel{border:1px solid #dce7e3;border-radius:10px;overflow:hidden;background:#fbfdfc}#network{width:100%;height:490px;touch-action:none}.detail{border-top:1px solid #dce7e3;padding:10px 14px;background:#fff;font-size:13px;min-height:43px;color:#40524e}.note{font-size:12px;color:#6c7875;line-height:1.5;margin:10px 0 0}strong{color:#233e35}@media(max-width:650px){main{padding:10px}#network{height:410px}.legend{margin-left:0;width:100%}.toolbar button{padding:7px 9px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Animal Species and Pronoun Relationships</h1>
+<p class="sub">Interactive network of the ten most frequent animal species in our dataset. Select a species or pronoun to explore its connections.</p>
+<div class="toolbar">
+<button id="fit">Fit graph</button>
+<button id="reset">Reset layout</button>
+<button id="physics" aria-pressed="false">Enable motion</button>
+<div class="legend"><span><i class="dot" style="background:#8fb5a5"></i>Animal species</span><span><i class="dot" style="background:#4b79ac"></i>Pronouns</span></div>
+</div>
+<div class="panel"><div id="network" role="img" aria-label="Interactive network graph connecting ten animal species to he/him, she/her and it pronouns. Click nodes or lines to inspect counts."></div><div class="detail" id="details" aria-live="polite">Click a node or connection to see the underlying counts.</div></div>
+<p class="note">Source: <em>kids-book-animals</em> dataset, 841 animal-character records overall. This network includes only the ten most frequent animal groups. Lines represent observed species–pronoun combinations; thicker lines indicate more records, not stronger causal relationships. This visualization recreates the data relationships, rather than reproducing Palladio's original node positioning.</p>
+</main>
+<script>
+(function(){
+const matrix = [
+ ['bear',59,36,0],['rabbit',47,22,1],['mouse',35,22,0],['cat',28,26,3],
+ ['pig',28,17,0],['dog',33,8,0],['bird',16,19,2],['fox',17,2,0],
+ ['elephant',15,3,1],['dinosaur',13,6,0]
+];
+const categories=[['he/him','#4b79ac'],['she/her','#d78e9e'],['it','#999da5']];
+const initialPositions=[[-375,-190],[-375,-95],[-375,0],[-375,95],[-375,190],[375,-190],[375,-95],[375,0],[375,95],[375,190]];
+const ns=matrix.map((r,i)=>({id:r[0],label:r[0],group:'species',value:12,x:initialPositions[i][0],y:initialPositions[i][1],title:`${r[0]}: ${r[1]+r[2]+r[3]} character records`,fixed:false}));
+const ps=[{id:'he/him',label:'he/him',group:'pronouns',value:32,x:-60,y:-85},{id:'she/her',label:'she/her',group:'pronouns',value:28,x:60,y:85},{id:'it',label:'it',group:'pronouns',value:13,x:270,y:0}];
+const es=[]; matrix.forEach(r=>[r[1],r[2],r[3]].forEach((n,i)=>{if(n){const pronoun=categories[i][0];es.push({id:`${r[0]}-${pronoun}`,from:r[0],to:pronoun,value:n,width:1+Math.sqrt(n)*0.75,title:`${r[0]} → ${pronoun}: ${n} records`,color:{color:categories[i][1],opacity:0.43,highlight:categories[i][1],hover:categories[i][1]},selectionWidth:2,hoverWidth:1});}}));
+const nodes=new vis.DataSet([...ns,...ps]);const edges=new vis.DataSet(es);const container=document.getElementById('network');
+const options={autoResize:true,physics:{enabled:false},interaction:{hover:true,tooltipDelay:120,navigationButtons:false,keyboard:{enabled:true,bindToWindow:false}},nodes:{shape:'dot',font:{size:17,color:'#293a36',face:'Arial',strokeWidth:3,strokeColor:'#ffffff'},borderWidth:1.5,shadow:false,scaling:{min:16,max:34}},groups:{species:{color:{background:'#8fb5a5',border:'#5a9380',highlight:{background:'#76ae9a',border:'#356e59'}},size:15},pronouns:{color:{background:'#4b79ac',border:'#315781',highlight:{background:'#376c9e',border:'#1b456b'}},font:{color:'#233b57'},size:25}},edges:{smooth:{type:'continuous',roundness:0.25},chosen:true},layout:{improvedLayout:false}};
+let network=new vis.Network(container,{nodes,edges},options);
+function fit(){network.fit({animation:{duration:350,easingFunction:'easeInOutQuad'}})}
+network.once('afterDrawing',()=>fit());
+function detail(s){document.getElementById('details').innerHTML=s}
+network.on('click',p=>{
+ if(p.nodes.length){const id=p.nodes[0]; const r=matrix.find(r=>r[0]===id);
+ if(r){const total=r[1]+r[2]+r[3];detail(`<strong>${id}</strong>: ${total} records — he/him ${r[1]} (${(100*r[1]/total).toFixed(1)}%), she/her ${r[2]} (${(100*r[2]/total).toFixed(1)}%), it ${r[3]} (${(100*r[3]/total).toFixed(1)}%).`)}
+ else{const idx=categories.findIndex(c=>c[0]===id);const total=matrix.reduce((a,r)=>a+r[idx+1],0);const linked=matrix.filter(r=>r[idx+1]>0).length;detail(`<strong>${id}</strong>: ${total} character records across ${linked} of the 10 animal species shown.`)}
+ } else if(p.edges.length){const e=edges.get(p.edges[0]);detail(`<strong>${e.from} → ${e.to}</strong>: ${e.value} character records.`)}
+ else detail('Click a node or connection to see the underlying counts.');
+});
+document.getElementById('fit').addEventListener('click',fit);
+document.getElementById('reset').addEventListener('click',()=>{document.getElementById('physics').setAttribute('aria-pressed','false');document.getElementById('physics').textContent='Enable motion';network.setOptions({physics:{enabled:false}});nodes.update([...ns,...ps].map(n=>({id:n.id,x:n.x,y:n.y})));detail('Layout reset. Click a node or connection to see the underlying counts.');setTimeout(fit,50)});
+document.getElementById('physics').addEventListener('click',e=>{const enabled=e.target.getAttribute('aria-pressed')!=='true';e.target.setAttribute('aria-pressed',String(enabled));e.target.textContent=enabled?'Stop motion':'Enable motion';network.setOptions({physics:enabled?{enabled:true,solver:'forceAtlas2Based',stabilization:{enabled:true,iterations:100}}:{enabled:false}})});
+})();
+</script>
+</body>
+</html>
