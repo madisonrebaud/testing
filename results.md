@@ -35,6 +35,33 @@ This network visualization examines how different animal species are connected t
 
 This visualization examines the geographic distribution of publishing headquarters associated with the children's books in our dataset. By mapping publisher headquarters across different cities, we can identify where publishing activity is concentrated and explore how the geographic organization of the publishing industry may influence which stories are produced and circulated.
 
-<div class='tableauPlaceholder' id='viz1795905331286' style='position: relative'><noscript><a href='#'><img alt='Global Distribution of Children&#39;s Book Publisher Headquarters ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Gl&#47;GlobalDistributionofChildrensBookPublisherHeadquarters&#47;HQMap&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='GlobalDistributionofChildrensBookPublisherHeadquarters&#47;HQMap' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Gl&#47;GlobalDistributionofChildrensBookPublisherHeadquarters&#47;HQMap&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1795905331286');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Humanities Final Project</title>
+
+  <!-- Step 1: Load Tableau Embedding API v3 Library -->
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Global Distribution of Children's Book Publisher HQs</h1>
+  </header>
+
+  <main>
+    <!-- Step 2: Interactive Tableau Map Web Component -->
+    <tableau-viz id="publisherMap"
+      src="https://public.tableau.com:9443/views/GlobalDistributionofChildrensBookPublisherHeadquarters/HQMap?:language=en-US&publish=yes"
+      toolbar="bottom"
+      hide-tabs>
+    </tableau-viz>
+  </main>
+
+</body>
+</html>
+
 
 *Figure 3: Global Distribution of Children's Book Publisher Headquarters. This map visualizes the geographic distribution of 117 publishing imprints across 17 cities. New York City accounts for the largest share, representing 69.2% (81 out of 117) of the publishing imprints and 80.0% of the catalog volume analyzed in the mapping assessment. London follows with 8.5% of imprints. Together, these two cities account for approximately 77.7% of the publishing imprints, highlighting the concentration of publishing headquarters in major Western cities.*
