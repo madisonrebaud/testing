@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Humanities Final Project</title>
+
+  <!-- Step 1: Load Tableau Embedding API v3 Library -->
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Global Distribution of Children's Book Publisher HQs</h1>
+  </header>
+
+  <main>
+    <!-- Step 2: Interactive Tableau Map Web Component -->
+    <tableau-viz id="publisherMap"
+      src="https://public.tableau.com:9443/views/GlobalDistributionofChildrensBookPublisherHeadquarters/HQMap?:language=en-US&publish=yes"
+      toolbar="bottom"
+      hide-tabs>
+    </tableau-viz>
+  </main>
+
+</body>
+</html>
