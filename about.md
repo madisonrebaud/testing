@@ -40,7 +40,7 @@ title: About
 </div>
 <h2>Madison</h2>
 <p class="role">Web Designer</p>
-<p>Madison is a 3rd-year Art History major with a French Minor. She is from San Francisco, CA.</p>
+<p>Madison is a 3rd-year Art History major with a French Minor. She is from San Francisco, CA and loves arts and crafts.</p>
 </div>
 <div class="bio-card">
 <div class="bio-photo">
