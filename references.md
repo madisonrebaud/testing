@@ -9,11 +9,11 @@ title: References
 
 2. Berry, Taylor, and Julia Wilkins. “The Gendered Portrayal of Inanimate Characters in Children’s Books.” *Journal of Children’s Literature*, vol. 43, no. 2, 2017, pp. 4-15. ProQuest, https://www.proquest.com/scholarly-journals/gendered-portrayal-inanimate-characters-childrens/docview/1964434636/se-2.
 
-3. Casey, Kennedy, et al. “Sixty Years of Gender Representation in Children’s Books: Conditions Associated with Overrepresentation of Male versus Female Protagonists.” *PLoS One*, vol. 16, no. 12, Dec. 2021, p. e0260566, https://doi.org/10.1371/journal.pone.0260566.
+3. Caré, Sarah. “Female Animal Characters in Roald Dahl’s Children’s Books: A Feminist Approach.” *Miscelánea*, vol. 69, Jan. 2024, pp. 111-30, https://doi.org/10.26754/ojs_misc/mj.20248807.
 
-4. Caré, Sarah. “Female Animal Characters in Roald Dahl’s Children’s Books: A Feminist Approach.” *Miscelánea*, vol. 69, Jan. 2024, pp. 111-30, https://doi.org/10.26754/ojs_misc/mj.20248807.
+4. Casaretto, Emily. *Historical Perceptions of Gender in Marine Animals as Studied Through Children’s Educational Books*. 2019. University of Washington, thesis. *ProQuest Dissertations & Theses*. https://www.proquest.com/dissertations-theses/historical-perceptions-gender-marine-animals-as/docview/2311072762/se-2.
 
-5. Casaretto, Emily. *Historical Perceptions of Gender in Marine Animals as Studied Through Children’s Educational Books*. 2019. University of Washington, thesis. *ProQuest Dissertations & Theses*. https://www.proquest.com/dissertations-theses/historical-perceptions-gender-marine-animals-as/docview/2311072762/se-2.
+5. Casey, Kennedy, et al. “Sixty Years of Gender Representation in Children’s Books: Conditions Associated with Overrepresentation of Male versus Female Protagonists.” *PLoS One*, vol. 16, no. 12, Dec. 2021, p. e0260566, https://doi.org/10.1371/journal.pone.0260566.
 
 6. DeLoache, Judy S., et al. “The Three Bears Are All Boys: Mothers’ Gender Labeling of Neutral Picture Book Characters.” *Sex Roles*, vol. 17, nos. 3-4, 1987, pp. 163-78, https://doi.org/10.1007/BF00287623.
 
