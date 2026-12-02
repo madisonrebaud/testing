@@ -1,6 +1,7 @@
+
 ---
 layout: default
-title: References
+title: Bibliography
 ---
 
 # Annotated Bibliography
