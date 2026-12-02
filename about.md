@@ -1,8 +1,7 @@
 ---
 
 ---
-layout: default
-title: About & Methodology
+About & Methodology
 ---
 
 {% include navigation.html %}
