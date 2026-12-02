@@ -14,9 +14,13 @@ title: Species and Gender
 
 ## What Does the Visualization Show?
 
-<iframe src="https://public.tableau.com/views/pawsforperspective2/Sheet12?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="650" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Groups"></iframe>
+<iframe src="https://public.tableau.com/views/pawsforperspective2/Sheet12?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Groups"></iframe>
 
-<iframe src="https://public.tableau.com/views/pawsforperspective3/Sheet13?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="650" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Character Sizes"></iframe>
+text
+
+<iframe src="https://public.tableau.com/views/pawsforperspective3/Sheet13?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Character Sizes"></iframe>
+
+text
 
 ## Key Findings
 
