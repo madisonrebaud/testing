@@ -20,12 +20,19 @@ This visualization examines how gender representation varies across the top ten 
 
 *Figure 1: Gender Representation of Animal Characters by Species in Children's Books. Male characters dominate most species, particularly foxes (89.47%), dogs (80.49%), and elephants (78.95%). Birds are the only species where female characters outnumber male characters, at 51.35% compared to 43.24%. These findings suggest that gender representation varies by species, with male characters generally appearing more frequently than female characters.*
 
-Figures 2 and 3 zoom out. The first groups animals into broad classes, and the second groups them by size. 
+This network visualization examines how different animal species are connected to gendered and gender-neutral pronouns in children's books. Unlike the first visualization, which compares percentages, this graph highlights the relationships between animal species and the pronouns used to describe them.
+
+<iframe src="{{ '/animal-pronouns-network.html' | relative_url }}" width="100%" height="720" style="border:none;" title="Interactive Network of Animal Species and Pronouns"></iframe>
+
+*Figure 2: Relationships Between Animal Species and Gender in Children's Books. This network graph illustrates the connections between the ten most frequently represented animal species and three pronoun categories: "he/him," "she/her," and "it." Most species are connected to both male and female pronouns, while fewer are connected to the gender-neutral pronoun "it." The visualization highlights how gender-neutral representation is less widespread across species, reinforcing the broader pattern of gendered representation observed in Figure 1.*
+
+
+Figures 3 and 4 zoom out. The first groups animals into broad classes, and the second groups them by size. 
 <iframe src="https://public.tableau.com/views/pawsforperspective2/Sheet12?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Groups"></iframe>
-*Figure 2: Pronouns by animal class. Fish and marine mammals and reptiles, amphibians and dinosaurs are about 85% male. Birds come closest to parity, at about half "he/him."*
+*Figure 3: Pronouns by animal class. Fish and marine mammals and reptiles, amphibians and dinosaurs are about 85% male. Birds come closest to parity, at about half "he/him."*
 
 <iframe src="https://public.tableau.com/views/pawsforperspective3/Sheet13?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Character Sizes"></iframe>
-*Figure 3: Pronouns by animal size. "He/him" leads in every size category, with the smallest animals showing the lowest male share and the most "it" pronouns.*
+*Figure 4: Pronouns by animal size. "He/him" leads in every size category, with the smallest animals showing the lowest male share and the most "it" pronouns.*
 
 
 
