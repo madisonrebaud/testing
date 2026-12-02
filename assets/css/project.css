@@ -1,0 +1,160 @@
+
+/* General project styling */
+
+.home-hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: #eef2ed;
+  margin-bottom: 35px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #687d6d;
+  font-weight: bold;
+}
+
+.home-hero h1 {
+  font-size: 44px;
+  letter-spacing: 4px;
+  color: #354c42;
+  margin: 20px 0;
+}
+
+.hero-subtitle {
+  font-size: 15px;
+  color: #687d6d;
+}
+
+.hero-question {
+  margin-top: 45px;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  color: #354c42;
+}
+
+.hero-question span {
+  display: block;
+  font-size: 20px;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.question-card,
+.finding-card,
+.explore-card {
+  background: #f5f6f2;
+  padding: 22px;
+  margin: 18px 0;
+  border-radius: 5px;
+}
+
+.question-card h3,
+.explore-card h3 {
+  color: #354c42;
+  margin-top: 0;
+}
+
+.finding-grid,
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.finding-card {
+  text-align: center;
+  margin: 0;
+}
+
+.finding-number {
+  display: block;
+  font-size: 36px;
+  font-weight: bold;
+  color: #354c42;
+}
+
+.finding-label {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin: 8px 0;
+  color: #8a7054;
+}
+
+.finding-card p {
+  font-size: 13px;
+}
+
+.explore-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.explore-card {
+  margin: 0;
+}
+
+.explore-card a {
+  color: #607b67;
+  font-weight: bold;
+}
+
+.try-it {
+  background: #eef2ed;
+  padding: 25px;
+  text-align: center;
+  border-radius: 5px;
+}
+
+.pronoun-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.pronoun-buttons button {
+  padding: 10px 24px;
+  background: white;
+  color: #354c42;
+  border: 1px solid #809283;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.pronoun-buttons button:hover,
+.pronoun-buttons button.active {
+  background: #354c42;
+  color: white;
+}
+
+#pronoun-result {
+  margin-top: 20px;
+}
+
+.closing-statement {
+  text-align: center;
+  padding: 40px 15px;
+  color: #354c42;
+}
+
+.closing-statement h2 {
+  font-family: Georgia, serif;
+}
+
+@media (max-width: 650px) {
+  .finding-grid,
+  .explore-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-hero h1 {
+    font-size: 30px;
+  }
+
+  .hero-question {
+    font-size: 24px;
+  }
+}
