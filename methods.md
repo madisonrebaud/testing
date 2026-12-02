@@ -4,7 +4,7 @@ title: Methods
 
 [Home](./)
 
-# Methods
+### Methods
 
 Our project, *Paws for Perspective*, explores the historical evolution and cultural execution of gender representation among animal characters in popular English-language children's picture books [1, 3-5]. While most interpretations of literature often focus on human protagonists, nonhuman characters carry deep-seated social weight in early childhood socialization, commonly serving as unspoken conduits for gender norms and societal expectations [5-7].
 
@@ -27,17 +27,40 @@ Raw data was categorized and normalized to facilitate longitudinal and cross-spe
 #### **3. Presentation (Visualization & Public Interface)**
 Following digital humanities principles, our findings are integrated directly into a public-facing web narrative rather than presented as an isolated gallery:
 * **Quantitative Visualizations**: Developed interactive Tableau charts - including 100% stacked bar graphs, longitudinal line graphs, scatter plots, and grouped bar charts - to map changes in gender ratios over time and measure representation against reader ratings [3-5, 7].
-* 
+* Network & Spatial Mapping**: Built a network graph in **Palladio** to visualize species-pronoun connections and a proportional symbol map in **Tableau** to visualize publisher HQ concentrations. Grounded in critical cartography (J.B. Harley; David Turnbull), our spatial visualization demonstrates how cartographic design reveals institutional power - exposing how **69.2% of publishing imprints (81 out of 117)** are concentrated in New York City, reinforcing centralized editorial standards.
+* **Web Architecture**: Implemented on GitHub Pages using clean HTML/Markdown for transparent navigation, responsive design, and accessible presentation.
 
-## Data sources
+#### Data sources
+* **'kids-book-animals.csv'**: Core dataset containing 841 animal-character entries, cataloging book title, species, animal group, explicit pronoun, author, publication year/decade, publisher, ISBN, Goodreads review metrics, and book descriptions [3, 4].
+* **'survey-animal-stories.csv'**: Empirical reader survey dataset collecting response from ~1,300 participants to measure how humans naturally assign gender to animal species prompts without textual context [2, 8].
+* **'Publisher HQ Cities.csv'**: Custom-built spatial directory mapping 117 publisher imprints across 17 global cities to their corporate headquarters and spatial coordinates.
+* **Secondary Scholarly Literature**: Academic foundation drawing on gender representation studies in children's media (e.g., Janice McCabe et al. on *symbolic annihilation* [3]; Lenore Weitzman et al. on early socialization [5]; Judy DeLoache et al. [2] and Jennifer Lambdin et al. [8] on the *Animal = Male hypothesis*; Lara A. Wood on predator/prey stereotypes [13]; Martje Wijers & Anna Mihlic on translation defaults [14]).
 
+#### Process
 
-## Process
+1. **First Step: Sourcing, Sampling, & Boundary Definition (Sources Level)**
+     Retrieved the *Bears Will Be Boys* dataset from *The Pudding*, verified sampling parameters (~30 books/decade from 1950-2020s plus historical classics), and enforced strict exclusion rules regarding anthologies, group animals, visual cues, and sex-inherent species names [3, 4].
 
-1. First step you took
-2. Second step
-3. Third step
+2. **Second Step: Data Normalization, Geocoding, & Relational Modeling (Processing Level)**
+     Cleaned character records into normalized species categories and decade bins [3, 4, 12]. Researched corporate addresses for all 117 publishing houses in the dataset, converted locations into latitude/longitude coordinates, and linked spatial metadata to book records via a shared publisher key in Tableau. 
 
-## Tools
+3. **Third Step: Multi-Modal Visualization & Web Deployment (Presentation Level)**
+     Designed Tableau visualizations (decluttering axes and applying consistent color encoding), generated a Palladio network graph of animal-pronoun relationships, and published the interactive components onto our custom GitHub Pages website ('olam-ucla.github.io/pawsforperspective/').
+
+#### Tools
+
+* **Tableau Desktop/Public**: Primary Software used for constructing interactive bar charts, longitudinal line graphs, scatter plots, and proportional symbol geographic maps.
+* **Palladio**: Web-based digital humanities tool developed by Stanford University, used to render network graphs connecting animal species to pronoun nodes.
+* **GitHub Pages & Git**: Version control system and static web hosting platform used to build and publish the public project site.
+* **GPT-4o (Primary Data Collection**: Generative AI model utilized by the original *The Pudding* researchers during dataset creation to assist in identifying children's picture books featuring animal characters [3].
+
+##### **Generative AI Use Disclosure**
+In accordance with course methodology standards, our project team discloses the use of Generative AI tools during our research and web design workflow:
+* **Tableau Formatting & Visualization Assistance**: Our team utilized AI assistants specifically for technical, step-by-step guidance on adjusting chart formatting, troubleshooting calculation fields, and fine-tuning visual layout settings in Tableau.
+* **Verification & Evaluation**: All AI-suggested software instructions were manually tested, evaluated, and adapted directly within Tableau by team members to ensure data accuracy and visual clarity before publishing. No generative text models were used to write or replace the team's critical analytical narrative.
+
+### References (Works Cited Index)
+
+1. 
 
 Software or equipment you used.
