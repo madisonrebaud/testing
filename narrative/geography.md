@@ -14,7 +14,7 @@ title: Publishing Geography
 
 ## Mapping Publisher Headquarters
 
-[Insert your publisher headquarters map.]
+<iframe src="https://public.tableau.com/views/GlobalDistributionofChildrensBookPublisherHeadquarters/HQMap?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="650" style="border:none;" title="Global Distribution of Children's Book Publisher Headquarters"></iframe>
 
 ## Key Findings
 
