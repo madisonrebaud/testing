@@ -12,32 +12,11 @@ title: Narrative
 
 ## The Gender Behind the Animal
 
-A bear, a rabbit, a fox, or a mouse: animal characters
-are some of the most familiar figures in children's
-literature. But while their species may be immediately
-recognizable, their gender is not always so obvious.
+A talking bear can wear clothes, go to school, and have an entire personality invented for it. Someone also decides whether to call that bear “he” or “she.” If you pictured the bear as a boy, try the same sentence with a cat. Did anything change?
 
-When a story describes an animal as "he" or "she,"
-it makes a decision that goes beyond simply identifying
-the character. These linguistic choices raise questions
-about how gender is assigned to nonhuman characters
-and what assumptions influence those decisions.
+Judy DeLoache and her colleagues caught a moment like this in a study of mothers looking at picture books with their toddlers. Across three books, the mothers referred to 95% of the characters whose gender was unspecified as male. The researchers counted both names and pronouns. A child sitting on a parent’s lap could hear a character called “he” even if that word appeared nowhere on the page (DeLoache et al. 163).
 
-Through an analysis of animal characters in children's
-picture books, we investigate how these patterns vary
-across species, historical periods, and publishing
-institutions. We also consider how readers themselves
-assign gender to animals.
-
-Our findings suggest that the language used to describe
-animal characters is not evenly distributed. Certain
-pronouns appear much more frequently than others,
-and differences emerge when we examine individual
-species and animal classifications.
-
-The following sections explore these patterns and
-consider what they reveal about the relationship
-between language, gender, and children's literature.
+Paws for Perspective starts with that distinction between the words on the page and the ones a reader brings to it. We argue that “he” often serves as a default for an animal character. One place we can see that happening is in the stories people wrote themselves. Among responses that used a pronoun, “he” came first in each of the three respondent gender groups we examined. The books let us ask a more specific question. Is “he” an equally good guess for a bear, a cat, and a duck?
 
 ---
 
