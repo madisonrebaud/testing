@@ -13,46 +13,14 @@
 <body>
   <a id="skip-to-content" href="#content">Skip to the content.</a>
 
+  <!-- Simple text-only header -->
   <header class="site-header" role="banner">
-
-    <!-- Collage -->
-    <div class="collage-hero" aria-hidden="true">
-      {% assign ok_types = ".jpg .jpeg .png .webp .gif .avif .svg" %}
-      {% assign shown = 0 %}
-      {% assign found = 0 %}
-
-      {% for f in site.static_files %}
-        {% assign p = f.path | downcase %}
-        {% if p contains 'collage' %}
-          {% assign ext = f.extname | downcase %}
-          {% if ext != '.txt' and ext != '.md' %}
-            {% assign found = found | plus: 1 %}
-            {% if ok_types contains ext and shown < 9 %}
-              <img src="{{ f.path | uri_escape | relative_url }}" alt="">
-              {% assign shown = shown | plus: 1 %}
-            {% endif %}
-          {% endif %}
-        {% endif %}
-      {% endfor %}
-    </div>
-
-    <div class="site-header-overlay"></div>
-
-    {% if shown == 0 %}
-      {% if found == 0 %}
-        <p class="collage-hint">Collage: no pictures found. Upload them to a folder named collage (images/collage).</p>
-      {% else %}
-        <p class="collage-hint">Collage: found {{ found }} file(s) in the collage folder, but not a supported type. Use .jpg, .jpeg, .png, .webp or .gif.</p>
-      {% endif %}
-    {% endif %}
-
     <div class="site-header-text">
       <h1 class="site-title">
         <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
       </h1>
       <p class="site-tagline">{{ site.description }}</p>
     </div>
-
   </header>
 
   <!-- Main page content -->
@@ -60,6 +28,7 @@
 
     {{ content }}
 
+    <!-- Footer -->
     <footer class="site-footer">
       <span class="site-footer-owner">{{ site.title }} &middot; DGTHUM 101</span>
     </footer>
