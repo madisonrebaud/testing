@@ -5,8 +5,6 @@ title: Data Critique
 {% include navigation.html %}
 <link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">
 
-[Home](./)
-
 # Data Critique
 
 ## Overview
