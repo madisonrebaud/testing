@@ -32,7 +32,7 @@ Raw data was categorized and normalized to facilitate longitudinal and cross-spe
 #### **3. Presentation (Visualization & Public Interface)**
 Following digital humanities principles, our findings are integrated directly into a public-facing web narrative rather than presented as an isolated gallery:
 * **Quantitative Visualizations**: Developed interactive Tableau charts - including 100% stacked bar graphs, longitudinal line graphs, scatter plots, and grouped bar charts - to map changes in gender ratios over time and measure representation against reader ratings [3-5, 7].
-* Network & Spatial Mapping**: Built a network graph in **Palladio** to visualize species-pronoun connections and a proportional symbol map in **Tableau** to visualize publisher HQ concentrations. Grounded in critical cartography (J.B. Harley; David Turnbull), our spatial visualization demonstrates how cartographic design reveals institutional power - exposing how **69.2% of publishing imprints (81 out of 117)** are concentrated in New York City, reinforcing centralized editorial standards.
+* **Network & Spatial Mapping**: Built a network graph in **Palladio** to visualize species-pronoun connections and a proportional symbol map in **Tableau** to visualize publisher HQ concentrations. Grounded in critical cartography (J.B. Harley; David Turnbull), our spatial visualization demonstrates how cartographic design reveals institutional power - exposing how **69.2% of publishing imprints (81 out of 117)** are concentrated in New York City, reinforcing centralized editorial standards.
 * **Web Architecture**: Implemented on GitHub Pages using clean HTML/Markdown for transparent navigation, responsive design, and accessible presentation.
 
 #### Data sources
