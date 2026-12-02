@@ -10,7 +10,7 @@ title: Publishing Geography
 
 ## Where Are Children's Books Published?
 
-[Introduce the geographic dimension of the project.]
+Two books can sit side by side on a shelf, carry different publishers’ names, and still trace back to the same building. In our records, Aladdin, Atheneum Books for Young Readers, and Margaret K. McElderry Books all share a New York City address. Each is an imprint, a name under which a publisher releases books. We mapped those names to see how many places are represented on the publishing side of our collection.
 
 ## Mapping Publisher Headquarters
 
@@ -20,8 +20,10 @@ title: Publishing Geography
 
 ## Key Findings
 
-This visualization examines the geographic distribution of publishing headquarters associated with the children's books in our dataset. By mapping publisher headquarters across different cities, we can identify where publishing activity is concentrated and explore how the geographic organization of the publishing industry may influence which stories are produced and circulated.
+New York City is home to 81 of the 117 imprints (69.2%). Those imprints account for 80.0% of the catalog volume we analyzed. In other words, New York’s share grows when we count the books associated with its imprints. London comes second with 8.5% of imprints. Together, the two cities account for about 78% of the imprints on the map, leaving the remaining 15 cities to share just over a fifth.
 
 ## Interpretation and Limitations
 
-[Explain what publisher locations can tell us and what they cannot tell us about the books themselves.]
+That concentration matters when we return to our question about animal pronouns. When we report how often an animal is called “he” or “she” across the collection, books associated with New York imprints contribute heavily to the total. We would need to compare the books themselves before we could say whether pronoun choices differ by publisher or city.
+
+A headquarters address also answers a narrower question than the page title might suggest. It tells us where we located the imprint. It leaves open where the author wrote the story, where a child read it, and whether the publisher occupied that address when the book first appeared. The map helps us describe whose catalog we’re looking at and how far we can reasonably extend our findings.
