@@ -6,6 +6,7 @@ title: Home
 
 {% include navigation.html %}
 <link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/project.css' | relative_url }}">
 
 <div class="home-hero">
 
