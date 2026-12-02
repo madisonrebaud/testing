@@ -37,7 +37,9 @@ about familiar stories.
 
 # Project Methodology
 
-Our project follows three interconnected levels of
+Our project explores the historical evolution and cultural execution of gender representation among animal characters in popular English-language children's picture books [1, 3-5]. While most interpretations of literature often focus on human protagonists, nonhuman characters carry deep-seated social weight in early childhood socialization, commonly serving as unspoken conduits for gender norms and societal expectations [5-7].
+
+To analyze these patterns, our digital methodology addresses three levels of
 Digital Humanities research: **Sources, Processing, and
 Presentation.**
 
@@ -48,19 +50,16 @@ our findings all shape what our audience is able to see.
 
 ## 1. Sources: Where Does Our Data Come From?
 
-Our primary source is *Bears Will Be Boys*, a project by
-The Pudding that investigates gender representation among
-animal characters in children's picture books.
+Our primary research relies on the *Bears Will Be Boys* dataset created by researchers at *The Pudding* and *Polygraph* [3]. The sample contains **841 animal character records** across approximately **284 popular picture books** spanning from pre-1950 classics through the 2020s, accompanied by a **1,300 participant reader survey** [2, 8]. To break this down, roughly **30 books per decade** were sampled through careful selection using Goodreads community tags and review counts, the *New York Times* Children's Picture Book Bestseller List, and Miami University's Children's Book Database [3, 4].
 
 We use two datasets from the project:
 
-- `kids-book-animals.csv`: Records of animal characters
-  appearing in children's books, including book information,
-  animal species, pronouns, publication dates, and publisher
-  information.
-- `survey-animal-stories.csv`: Survey responses collected
-  from participants asked to imagine and complete stories
-  involving animal characters.
+- **`kids-book-animals.csv`**: Records of 841 animal characters
+  appearing in children's books, including book title,
+  animal species, animal group, explicit pronoun, author, publication year/decade, publisher, ISBN, Goodreads review metrics, and book description [3, 4].
+- **`survey-animal-stories.csv`**: Survey responses collected
+  from ~1,300 participants asked to imagine and complete stories
+  involving animal characters without textual context [2, 8].
 
 The book dataset contains 841 animal-character records
 associated with approximately 284 unique books. The
@@ -68,7 +67,7 @@ publication dates represented in the dataset range from
 1697 to 2023.
 
 The original project drew on popular children's books and
-resources including Goodreads, the New York Times
+resources including Goodreads, the *New York Times*
 Children's Picture Book Bestseller List, and Miami
 University's Children's Book Database.
 
@@ -81,6 +80,12 @@ English-language children's literature rather than every
 children's book ever published. Its emphasis on popular
 books also means that less widely circulated and
 independently published works may be underrepresented.
+
+To preserve analytical consistency across decades of publication, strict methodological boundaries and exclusions were established:
+* **Excluded Formats**: Story collections and anthologies (such as *Grimm's Fairy Tales*) were excluded to focus on single picture book narratives [3].
+* **Excluded Animal Categories**: Animals referenced exclusively in plural groups (e.g., "the birds") and species names that indicate biological sex (e.g., cow, hen, rooster, gander) were removed.
+* **Excluded Visual & Implicit Cues**: Character gender was strictly coded from directly articulated pronouns in the text, such as he/him, she/her, and it/they [2, 8]. Non-linguistic indicators, for example, illustrations, character clothing, and names, were intentionally left out [10]. As shown by scholars focusing on visual culture, visual cues can project a "masculine default" even when text remains neutral [9-11].
+* **Excluded Metadata**: Human characters, author/illustrator personal demographics, and library circulation numbers were excluded from the primary dataset.
 
 ## 2. Processing: How Did We Work With the Data?
 
@@ -95,6 +100,8 @@ and organized them into three broad categories:
 - He/him
 - She/her
 - Gender-neutral or other pronouns, including it and they
+
+Character records were grouped by species (e.g., bear, dog, mouse, bird, rabbit) and pronoun type to track the ratio of masculine default pronouns ('he/him') against feminine ('she/her') and neutral ('it/they') designations across publication decades [3-5, 12, 13].
 
 We then compared these categories across different animal
 species and publication periods.
@@ -134,7 +141,7 @@ We also developed an additional dataset containing
 information about publishing imprints and their
 headquarters.
 
-This involved connecting 117 publishing imprints with
+This involved connecting **117 publishing imprints** with
 their associated headquarters locations and geographic
 coordinates.
 
@@ -176,7 +183,7 @@ We use several digital tools and methods:
 
 We use Tableau to create interactive visualizations
 that help readers explore gender representation across
-species, categories, and other variables.
+species, categories, and other variables. To map changes in gender ratios over time and measure representation against reader ratings, we developed 100% stacked bar graphs, longitudinal line graphs, scatter plots, and grouped bar charts [3-5, 7].
 
 **Palladio and network visualization**
 
@@ -188,7 +195,7 @@ them.
 
 We map publishing headquarters to examine the geographic
 concentration of publishing imprints represented in
-our research.
+our research. Grounded in critical cartography (J.B. Harley; David Turnbull), our spatial visualization demonstrates how cartographic design reveals institutional power - exposing how **69.2% of publishing imprints (81 out of 117)** are concentrated in New York City, reinforcing centralized editorial standards.
 
 **HTML, CSS, and GitHub Pages**
 
@@ -281,45 +288,20 @@ written content for clarity, consistency, and quality.
 ---
 
 # GenAI Use Disclosure
-
-Transparency about the use of generative artificial
-intelligence is important to our research process.
-
-**[Complete this section based on the tools actually used
-by your team.]**
-
-If generative AI tools were used, identify:
-
-- The name of each tool.
-- Which parts of the project it assisted with.
-- Whether it was used for brainstorming, coding, data
-  organization, writing, or another purpose.
-- How the team reviewed, fact-checked, and revised
-  its output.
-
-AI-generated material was not treated as an independent
-source of evidence. Research claims, statistics, citations,
-and interpretations must be checked against the original
-sources and the team's own analysis.
-
-If no generative AI tools were used, replace this section
-with a statement confirming that.
+In accordance with course methodology standards, our project team discloses the use of Generative AI tools during our research and web design workflow:
+* **Tableau Formatting & Visualization Assistance**: Our team utilized AI assistants specifically for technical, step-by-step guidance on adjusting chart formatting, troubleshooting calculation fields, and fine-tuning visual layout settings in Tableau.
+* **Verification & Evaluation**: All AI-suggested software instructions were manually tested, evaluated, and adapted directly within Tableau by team members to ensure data accuracy and visual clarity before publishing. No generative text models were used to write or replace the team's critical analytical narrative.
 
 ---
 
 # Acknowledgments
 
-We would like to thank our instructor and teaching
-assistants in Digital Humanities 101 for their guidance
-throughout the quarter.
+We would like to thank our instructor, **Dr. Wendy Kurtz**, and teaching
+assistant, **Pietro Santachiara**, in *Introduction to Digital Humanities 101* for their guidance throughout the quarter. We also acknowledge the UCLA Digital Humanities program for providing the academic platform to present this work.
 
-We are also grateful to The Pudding and Polygraph for
-making their research and datasets available to the public.
+We are also grateful to *The Pudding* and *Polygraph* for
+making their *Bears Will Be Boys* research and datasets available to the public.
 
 Finally, we would like to acknowledge the researchers,
 writers, and scholars whose work informed our understanding
 of gender representation in children's literature.
-
-**[Add the names of your instructor, teaching assistants,
-and any additional individuals who directly assisted
-your team.]**
