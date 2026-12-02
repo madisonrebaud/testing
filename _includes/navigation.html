@@ -1,6 +1,6 @@
 
 <nav class="site-navigation" aria-label="Main navigation">
-  <a href="{{ '/' | relative_url }}" class="nav-home">HOME</a>
+  <a href="{{ '/' | relative_url }}">HOME</a>
 
   <details class="nav-dropdown">
     <summary>NARRATIVE</summary>
@@ -17,9 +17,14 @@
     </div>
   </details>
 
-  <a href="{{ '/about.html' | relative_url }}">ABOUT & METHODOLOGY</a>
+  <details class="nav-dropdown">
+    <summary>ABOUT & METHODOLOGY</summary>
+    <div class="dropdown-content">
+      <a href="{{ '/about/team.html' | relative_url }}">About the Team</a>
+      <a href="{{ '/about/methodology.html' | relative_url }}">Methodology</a>
+    </div>
+  </details>
 
   <a href="{{ '/datacritique.html' | relative_url }}">DATA CRITIQUE</a>
-
   <a href="{{ '/references.html' | relative_url }}">BIBLIOGRAPHY</a>
 </nav>
