@@ -81,3 +81,28 @@
   }
 }
 
+/* Keep all navigation links on one line */
+.site-navigation {
+  display: flex;
+  flex-wrap: nowrap !important;
+  justify-content: center;
+  gap: 20px !important;
+  padding: 14px 8px !important;
+}
+
+.site-navigation a,
+.site-navigation summary {
+  font-size: 12px !important;
+  letter-spacing: 0.6px !important;
+  padding: 8px 2px !important;
+  white-space: nowrap !important;
+}
+
+/* Allow scrolling on smaller screens */
+@media (max-width: 600px) {
+  .site-navigation {
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+}
+
