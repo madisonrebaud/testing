@@ -30,6 +30,11 @@ This network visualization examines how different animal species are connected t
 
 *Figure 2: Relationships Between Animal Species and Gender in Children's Books. This network graph illustrates the connections between the ten most frequently represented animal species and three pronoun categories: "he/him," "she/her," and "it." Most species are connected to both male and female pronouns, while fewer are connected to the gender-neutral pronoun "it." The visualization highlights how gender-neutral representation is less widespread across species, reinforcing the broader pattern of gendered representation observed in Figure 1.*
 
+<iframe src="[https://public.tableau.com/views/GenderRepresentationofAnimalCharactersbySpeciesinChildrensBooks/Sheet1?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes](https://public.tableau.com/app/profile/anika.chatradhi/viz/pawsforperspective/Sheet1?publish=yes)" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Predator, Prey/Herbivore and Omnivore Animal Characters"></iframe>
+
+*Figure 3: This visualization shows the distribution of Pronouns Across predator, prey/herbivore and omnivore classifications. Predators are the most male-coded, at 23% female. Prey/herbivores are 32% female and omnivores/scavengers 38%. This difference is statistically significant (χ² p = 0.003). Note: the dataset has no predator/prey, size or class columns, so each of the 119 animal groups was coded by hand: Predator (hunts other animals), Prey / herbivore, Omnivore / scavenger; size as Tiny (insect-size, mice), Small (cats, rabbits, birds), Medium (dogs, pigs, wolves), Large (bears, elephants, lions).* 
+
+
 
 ## Finding 3: Geographic Distribution of Children's Book Publishers
 
@@ -37,4 +42,4 @@ This visualization examines the geographic distribution of publishing headquarte
 
 <iframe src="https://public.tableau.com/views/GlobalDistributionofChildrensBookPublisherHeadquarters/HQMap?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="720" style="border:none;" title="Global Distribution of Children's Book Publisher Headquarters"></iframe>
 
-*Figure 3: Global Distribution of Children's Book Publisher Headquarters. This map visualizes the geographic distribution of 117 publishing imprints across 17 cities. New York City accounts for the largest share, representing 69.2% (81 out of 117) of the publishing imprints and 80.0% of the catalog volume analyzed in the mapping assessment. London follows with 8.5% of imprints. Together, these two cities account for approximately 77.7% of the publishing imprints, highlighting the concentration of publishing headquarters in major Western cities.*
+*Figure 4: Global Distribution of Children's Book Publisher Headquarters. This map visualizes the geographic distribution of 117 publishing imprints across 17 cities. New York City accounts for the largest share, representing 69.2% (81 out of 117) of the publishing imprints and 80.0% of the catalog volume analyzed in the mapping assessment. London follows with 8.5% of imprints. Together, these two cities account for approximately 77.7% of the publishing imprints, highlighting the concentration of publishing headquarters in major Western cities.*
