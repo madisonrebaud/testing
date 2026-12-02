@@ -4,9 +4,14 @@ title: Methods
 
 [Home](./)
 
+# About & Project Methodology
+
+Welcome to *Paws for Perspective*, a Digital Humanities research project developed for **Introduction to Digital Humanities 101** at the University of California, Los Angeles (UCLA). This page outlines our analytical methodology, dataset origins, technical tools, team roles, and project disclosures. 
+
+
 ### Methods
 
-Our project, *Paws for Perspective*, explores the historical evolution and cultural execution of gender representation among animal characters in popular English-language children's picture books [1, 3-5]. While most interpretations of literature often focus on human protagonists, nonhuman characters carry deep-seated social weight in early childhood socialization, commonly serving as unspoken conduits for gender norms and societal expectations [5-7].
+Our project explores the historical evolution and cultural execution of gender representation among animal characters in popular English-language children's picture books [1, 3-5]. While most interpretations of literature often focus on human protagonists, nonhuman characters carry deep-seated social weight in early childhood socialization, commonly serving as unspoken conduits for gender norms and societal expectations [5-7].
 
 To analyze these patterns, our digital methodology addresses **the three levels of a Digital Humanities project**: **Sources**, **Processing**, and **Presentation**. 
 
@@ -53,6 +58,9 @@ Following digital humanities principles, our findings are integrated directly in
 * **Palladio**: Web-based digital humanities tool developed by Stanford University, used to render network graphs connecting animal species to pronoun nodes.
 * **GitHub Pages & Git**: Version control system and static web hosting platform used to build and publish the public project site.
 * **GPT-4o (Primary Data Collection**: Generative AI model utilized by the original *The Pudding* researchers during dataset creation to assist in identifying children's picture books featuring animal characters [3].
+
+### Team Members & Responsibilities
+
 
 ##### **Generative AI Use Disclosure**
 In accordance with course methodology standards, our project team discloses the use of Generative AI tools during our research and web design workflow:
