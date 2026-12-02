@@ -1,4 +1,5 @@
 
+
 ---
 layout: default
 title: Bibliography
@@ -6,7 +7,6 @@ title: Bibliography
 
 {% include navigation.html %}
 <link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/project.css' | relative_url }}">
 
 # Annotated Bibliography
 
