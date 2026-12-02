@@ -22,7 +22,7 @@ title: Animal Categories
 
 text
 
-<iframe src="https://public.tableau.com/views/pawsforperspective/Sheet2?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="450" style="border:none;" title="Share of She/Her Characters Across Combinations of Predator/Prey Role and Animal Size"></iframe>
+<iframe src="https://public.tableau.com/views/pawsforperspective/Sheet2?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="500" style="border:none;" title="Share of She/Her Characters Across Combinations of Predator/Prey Role and Animal Size"></iframe>
 
 text
 
