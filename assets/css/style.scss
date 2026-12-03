@@ -396,3 +396,17 @@ $ink: #2b2b2b;
 @media (max-width: 520px) {
   .bio-card { flex: 0 0 100%; }
 }
+
+/* ---------- Softer page background ---------- */
+body {
+  background-color: #f7f3ec;   /* warm off-white / cream */
+}
+
+.main-content {
+  background-color: transparent;
+}
+
+/* Keep the menu dropdown matching the page */
+.dropdown-content {
+  background: #f7f3ec;
+}
