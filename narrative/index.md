@@ -23,12 +23,6 @@ Paws for Perspective starts with that distinction between the words on the page 
     <p><a href="{{ '/narrative/introduction.html' | relative_url }}">Read section →</a></p>
   </div>
 
-  <div class="explore-card">
-    <h3>02. The Dataset</h3>
-    What information are we analyzing?
-
-    <p><a href="{{ '/narrative/dataset.html' | relative_url }}">Read section →</a></p>
-  </div>
 
   <div class="explore-card">
     <h3>03. Species & Gender</h3>
