@@ -1,38 +1,205 @@
+
+
+# Methodology
+
+## Our Mission
+
+Paws for Perspective is a Digital Humanities project investigating
+how animal characters are gendered in children's picture books.
+
+We examine the language used to describe animals, particularly
+the pronouns assigned to them, and explore how these patterns
+vary across species and historical periods.
+
+Our project is interested in a seemingly simple question:
+why are some animals more likely to be described as "he,"
+while others are more frequently described as "she" or "it"?
+
+By combining data analysis, visualization, and critical
+interpretation, we investigate how language can reflect
+broader cultural assumptions about gender.
+
+Our goal is not simply to count animal characters, but to
+consider what those counts reveal, what they leave out,
+and how digital methods can help us ask new questions
+about familiar stories.
+
 ---
-layout: default
-title: Project methodology
+
+# Project Methodology
+
+Our project explores the historical evolution and cultural execution of gender representation among animal characters in popular English-language children's picture books [1, 3-5]. While most interpretations of literature often focus on human protagonists, nonhuman characters carry deep-seated social weight in early childhood socialization, commonly serving as unspoken conduits for gender norms and societal expectations [5-7].
+
+To analyze these patterns, our digital methodology addresses three levels of
+Digital Humanities research: **Sources, Processing, and
+Presentation.**
+
+Each level involves decisions that influence the final
+research. These decisions are not neutral. The sources we
+select, the categories we create, and the ways we visualize
+our findings all shape what our audience is able to see.
+
+## 1. Sources: Where Does Our Data Come From?
+
+Our primary research relies on the *Bears Will Be Boys* dataset created by researchers at *The Pudding* and *Polygraph* [3]. The sample contains **841 animal character records** across approximately **284 popular picture books** spanning from pre-1950 classics through the 2020s, accompanied by a **1,300 participant reader survey** [2, 8]. To break this down, roughly **30 books per decade** were sampled through careful selection using Goodreads community tags and review counts, the *New York Times* Children's Picture Book Bestseller List, and Miami University's Children's Book Database [3, 4].
+
+We use two datasets from the project:
+
+- **`kids-book-animals.csv`**: Records of 841 animal characters
+  appearing in children's books, including book title,
+  animal species, animal group, explicit pronoun, author, publication year/decade, publisher, ISBN, Goodreads review metrics, and book description [3, 4].
+- **`survey-animal-stories.csv`**: Survey responses collected
+  from ~1,300 participants asked to imagine and complete stories
+  involving animal characters without textual context [2, 8].
+
+The book dataset contains 841 animal-character records
+associated with approximately 284 unique books. The
+publication dates represented in the dataset range from
+1697 to 2023.
+
+The original project drew on popular children's books and
+resources including Goodreads, the *New York Times*
+Children's Picture Book Bestseller List, and Miami
+University's Children's Book Database.
+
+We selected these sources because they allow us to examine
+both the language used in published literature and the
+assumptions people make when imagining animals themselves.
+
+However, the dataset represents a particular selection of
+English-language children's literature rather than every
+children's book ever published. Its emphasis on popular
+books also means that less widely circulated and
+independently published works may be underrepresented.
+
+To preserve analytical consistency across decades of publication, strict methodological boundaries and exclusions were established:
+* **Excluded Formats**: Story collections and anthologies (such as *Grimm's Fairy Tales*) were excluded to focus on single picture book narratives [3].
+* **Excluded Animal Categories**: Animals referenced exclusively in plural groups (e.g., "the birds") and species names that indicate biological sex (e.g., cow, hen, rooster, gander) were removed.
+* **Excluded Visual & Implicit Cues**: Character gender was strictly coded from directly articulated pronouns in the text, such as he/him, she/her, and it/they [2, 8]. Non-linguistic indicators, for example, illustrations, character clothing, and names, were intentionally left out [10]. As shown by scholars focusing on visual culture, visual cues can project a "masculine default" even when text remains neutral [9-11].
+* **Excluded Metadata**: Human characters, author/illustrator personal demographics, and library circulation numbers were excluded from the primary dataset.
+
+## 2. Processing: How Did We Work With the Data?
+
+After identifying our sources, we organized and transformed
+the information to make comparisons possible.
+
+### Organizing animal characters
+
+We examined the pronouns associated with animal characters
+and organized them into three broad categories:
+
+- He/him
+- She/her
+- Gender-neutral or other pronouns, including it and they
+
+Character records were grouped by species (e.g., bear, dog, mouse, bird, rabbit) and pronoun type to track the ratio of masculine default pronouns ('he/him') against feminine ('she/her') and neutral ('it/they') designations across publication decades [3-5, 12, 13].
+
+We then compared these categories across different animal
+species and publication periods.
+
+This allowed us to examine whether certain animals were
+consistently associated with particular pronouns and whether
+the distribution changed over time.
+
+### Creating additional categories
+
+The original dataset does not include every variable
+necessary for our research questions.
+
+To explore whether animal characteristics might relate
+to gender representation, we developed additional
+classifications for animal groups.
+
+These included:
+
+- Predator
+- Prey / herbivore
+- Omnivore / scavenger
+
+We also developed size classifications for the animals.
+
+These categories were assigned through our own research
+and judgment rather than taken directly from the original
+dataset.
+
+As a result, they should be understood as analytical
+interpretations rather than objective or universally
+accepted biological classifications.
+
+### Geographic processing
+
+We also developed an additional dataset containing
+information about publishing imprints and their
+headquarters.
+
+This involved connecting **117 publishing imprints** with
+their associated headquarters locations and geographic
+coordinates.
+
+We used these records to create a spatial visualization
+examining where the publishers represented in our dataset
+are geographically concentrated.
+
+This was an additional research decision made by our team.
+The original animal-character dataset does not directly
+contain all of this geographic information.
+
+### Data limitations
+
+Throughout processing, we had to make decisions about
+missing information, inconsistent categories, and the
+interpretation of ambiguous records.
+
+We recognize that every additional classification introduces
+assumptions. For this reason, we distinguish between
+information directly included in the original dataset and
+categories developed by our team.
+
+For a more detailed examination of these limitations,
+see our [Data Critique](../datacritique.html).
+
+## 3. Presentation: How Do We Communicate Our Findings?
+
+The final level of our project concerns how we present
+our research to an audience.
+
+Rather than presenting our findings as a collection of
+unconnected charts, we use a website to integrate our
+data, visualizations, and written interpretation into
+a broader narrative.
+
+We use several digital tools and methods:
+
+**Tableau**
+
+We use Tableau to create interactive visualizations
+that help readers explore gender representation across
+species, categories, and other variables. To map changes in gender ratios over time and measure representation against reader ratings, we developed 100% stacked bar graphs, longitudinal line graphs, scatter plots, and grouped bar charts [3-5, 7].
+
+**Palladio and network visualization**
+
+We use network visualization to illustrate relationships
+between animal species and the pronouns associated with
+them.
+
+**Spatial visualization**
+
+We map publishing headquarters to examine the geographic
+concentration of publishing imprints represented in
+our research. Grounded in critical cartography (J.B. Harley; David Turnbull), our spatial visualization demonstrates how cartographic design reveals institutional power - exposing how **69.2% of publishing imprints (81 out of 117)** are concentrated in New York City, reinforcing centralized editorial standards.
+
+**HTML, CSS, and GitHub Pages**
+
+We use HTML and CSS to structure and style the website,
+while GitHub Pages provides the platform through which
+our project is publicly accessible.
+
+These presentation choices allow readers to engage
+with the data directly while also providing written
+interpretation and critical context.
+
+We believe that an effective Digital Humanities project
+should not simply make information available. It should
+help readers understand why the information matters.
+
 ---
-
-# Project methodology
-
-*Paws for Perspective* compares two ways an animal acquires a gendered label. One is through the language of a published picture book. The other is through a writer’s choice while finishing a short story. Keeping those sources separate shapes what we count, which comparisons we make, and how we present them.
-
-## Sources
-
-Melanie Walsh and her collaborators at *The Pudding* compiled popular English-language picture books using Goodreads, the *New York Times* bestseller list, and Miami University’s Children’s Book Database. They used tags, descriptions, GPT-4o screening, and manual review to identify relevant books, then selected roughly 30 titles with the most Goodreads ratings in each decade from 1950 onward, with a separate group of older classics. Their released book file contains 841 animal-character appearances and 284 distinct Goodreads links. Repeat appearances can occur across books. Textual labels include gendered titles and family roles as well as pronouns. [Original essay and methods](https://pudding.cool/2025/07/kids-books/) and [data files and codebook](https://github.com/the-pudding/kids-book-animals/tree/main/static/assets/data).
-
-The second file contains 1,327 short stories from a 2025 survey distributed through The Pudding’s newsletter and social media. The prompt supplied the opening of a story and varied the animal. Age and gender were optional. We chose these stories because respondents supplied their own words. The survey offers no direct record of an individual child reading one of the selected books.
-
-Catherine D’Ignazio and Lauren F. Klein ask whose experiences become visible through data collection. Here, recent Goodreads users help determine which older books enter the sample. A family’s much-loved book can leave little trace in those ratings. We therefore describe the collection as popular English-language picture books and identify the community that helped make them visible ([D’Ignazio and Klein, ch. 1](../references.html#dignazio-klein)).
-
-## Processing
-
-- **Animal groups.** We use the original group field, which combines some animal names. Each appearance has one of three released book labels (“he/him,” “she/her,” or “it”). Each bar in Figure 1 divides by all records for that animal group. Figure 2 draws one connection for each nonzero combination of group and label. We retain repeat appearances because our question concerns representations across books.
-- **Class, size, and role.** The team added broad animal classes, four sizes, and one primary ecological role per animal group. These describe typical real animals. They apply across a species’ appearances, even if a fictional character behaves differently. The heatmap divides the “she/her” count in each role–size cell by the number of appearances in that cell. The comparisons are descriptive.
-- **Publication periods.** We use the populated publication-year field to construct decades beginning in 1950. The final period ends in 2023. We divide character counts by all appearances in each period, keeping “it” in the denominator. This avoids treating a missing value in the separate decade field as a missing publication year.
-- **Publisher geography.** Our directory pairs publisher strings with researched HQ labels and, where available, addresses and coordinates. We matched case and straight/curly apostrophes when joining publisher names to the book CSV, then counted unique Goodreads links for book totals. The map preserves the original location labels. We explicitly combine Brooklyn and New York only for the citywide comparison. One Brooklyn entry has a city but no coordinates, so it contributes to city totals without supplying its own map point.
-- **Survey comparisons.** Figure 9 includes 780 stories with a recorded pronoun and one of the three respondent-gender values shown. Within-group totals are 447, 301, and 32. Figure 10 uses all survey respondents with “he” or “she,” regardless of respondent gender, and book records from 1950–1999 for the same seven animal groups. Within each animal and source, the share is the “she” count divided by “he” plus “she.” We used the released CSV’s animal labels, which include rabbit. The essay’s prompt list says duck.
-
-## Presentation
-
-Tableau’s stacked bars show relative frequencies within groups of different sizes. The heatmap crosses two classifications, while the two networks answer different questions. The interactive book network uses the vis-network JavaScript library to expose individual counts. The books-and-survey network uses line width to show the “she” share in each source. The historical figure shows decade-level proportions calculated from the book CSV. We give counts beside the figures so readers can see the difference between a large percentage and a large sample.
-
-Alberto Cairo explains how a chart’s design can invite a stronger inference than its data support. That concern guided our use of a common denominator for the historical lines, an explicit end year for the final period, and counts beside the small survey groups ([Cairo](../references.html#cairo)). J. B. Harley’s discussion of cartographic choices also helps explain our choice of location. An office address locates an institution. The author’s home and the story’s setting are different places ([Harley](../references.html#harley)).
-
-We built the site in Markdown, HTML, and CSS with Jekyll on GitHub Pages. Readers can follow the chapters in sequence, open a Tableau view separately, or use the captions and data tables alongside the figures. [Read the data critique](../datacritique.html), [meet the team](team.html), or [visit the annotated bibliography](../references.html).
-
-## Acknowledgments and AI use
-
-We thank our instructor, Dr. Wendy Kurtz, and our teaching assistant, Pietro Santachiara, for their guidance in UCLA’s Introduction to Digital Humanities. We thank Walsh and the team at The Pudding and Polygraph for sharing their data and methods.
-
-We used ChatGPT for Tableau troubleshooting, drafting and revising website text, checking calculations and citations, and editing the GitHub Pages site. Tableau instructions were tested in the software. During the site review, percentages were recomputed from the original CSVs, figure descriptions were compared with the published visuals, and citations were checked against the works they describe. Those checks led to a corrected heatmap caption and a new historical chart with an explicit denominator. The original researchers’ use of GPT-4o to help identify candidate books was a separate part of their data collection ([Walsh](../references.html#walsh)).
