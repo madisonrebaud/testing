@@ -3,9 +3,6 @@ layout: default
 title: Species and Gender
 ---
 
-{% include navigation.html %}
-<link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">
-
 # Species and Gender
 
 ## Does Species Influence Pronoun Representation?
