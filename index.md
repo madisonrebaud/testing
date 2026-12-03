@@ -52,23 +52,23 @@ Children's books are often among the first places where we encounter stories abo
 
 <div class="home-topic-grid">
   <article class="home-topic-card">
-    <h3>**Species and Gender**</h3>
+    <h3><strong>Species and Gender</strong></h3>
     <p>Are certain animal species more likely to be referred to with particular pronouns?</p>
   </article>
   <article class="home-topic-card">
-    <h3>**Animal Roles**</h3>
+    <h3><strong>Animal Roles</strong></h3>
     <p>Does an animal’s assigned ecological category (a predator, prey/herbivore, or omnivore/scavenger) relate to its pronoun representation?</p>
   </article>
   <article class="home-topic-card">
-    <h3>**Historical Patterns**</h3>
+    <h3><strong>Historical Patterns</strong></h3>
     <p>How has the use of pronouns for animal characters changed across publication periods?</p>
   </article>
   <article class="home-topic-card">
-    <h3>**Publishing Geography**</h3>
+    <h3><strong>Publishing Geography</strong></h3>
     <p>Where are the publishers behind these books headquartered?</p>
   </article>
   <article class="home-topic-card">
-    <h3>**Reader Perceptions**</h3>
+    <h3><strong>Reader Perceptions</strong></h3>
     <p>What assumptions do readers bring when interpreting the gender of animal characters?</p>
   </article>
 </div>
