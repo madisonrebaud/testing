@@ -29,7 +29,7 @@ In this sample, the chart does not show a steady increase in “she/her” repre
 The time series makes changes across publication years easier to see. It describes the books in our sample; by itself, it cannot establish why representation changed or whether the same pattern holds across all children’s publishing.
 
 These findings directly align with and expand upon foundational research in children's media:
-* **Janice McCabe et al.**observed that male animals appeared as central characters far more often than female animals throughout 20th-century picture books (216–17).
+* **Janice McCabe et al.** observed that male animals appeared as central characters far more often than female animals throughout 20th-century picture books (216–17).
 * **Kennedy Casey et al.** noted that while the overall share of male protagonists fell between 1960 and 2020, male leads still substantially outnumbered female leads near the end of that period (7).
 
 As our time-series analysis demonstrates, a gender gap can shrink over select decades and yet remain stubbornly visible on the shelf today. [Read Casey and colleagues’ study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0260566).
