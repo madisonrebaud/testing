@@ -36,7 +36,7 @@ Figures 3 and 4 zoom out. The first groups animals into broad classes, and the s
 
 
 ## Key Findings
-**The male default appears across most animal species. **
+**The male default appears across most animal species.**
 
 Across the ten most frequently represented species, he/him is more common than she/her for nine of them. The imbalance is especially pronounced among foxes (89.47% he/him), dogs (80.49%), and elephants (78.95%). Birds are the exception: 51.35% of bird characters are referred to with she/her, compared with 43.24% referred to with he/him.
 
