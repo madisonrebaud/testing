@@ -13,7 +13,7 @@ title: About the Team
 
 **Editor**
 
-Sociology major with a minor in Public Affairs, from Santa Clarita, California. Vivienne has been dancing since age five.
+Vivienne is a sociology major with a minor in Public Affairs, from Santa Clarita, California. She has been dancing since age five.
 
 ---
 
@@ -25,7 +25,7 @@ Sociology major with a minor in Public Affairs, from Santa Clarita, California. 
 
 **Data Specialist**
 
-Second-year Statistics and Data Science major with a Data Science Engineering minor, from Charlotte, North Carolina. Spoorthi loves kombucha.
+Spoorthi is a second-year Statistics and Data Science major with a Data Science Engineering minor, from Charlotte, North Carolina. She loves kombucha.
 
 ---
 
@@ -37,7 +37,7 @@ Second-year Statistics and Data Science major with a Data Science Engineering mi
 
 **Web Designer**
 
-Third-year Art History major with a French minor, from San Francisco. Madison enjoys visiting museums.
+Madison is a third-year Art History major with a French minor, from San Francisco. She enjoys visiting museums.
 
 ---
 
@@ -49,7 +49,7 @@ Third-year Art History major with a French minor, from San Francisco. Madison en
 
 **Project Manager**
 
-Statistics & Data Science major with a Film minor, graduating in 2029. Olive is from Canada and enjoys sewing.
+Olive is a Statistics & Data Science major with a Film minor. Olive enjoys sewing and photography.
 
 ---
 
@@ -61,7 +61,7 @@ Statistics & Data Science major with a Film minor, graduating in 2029. Olive is 
 
 **Data Visualization Specialist**
 
-Third-year Statistics and Data Science major with a History minor, from San Jose, California.
+Anika is a third-year Statistics and Data Science major with a History minor, from San Jose, California.
 
 ---
 
@@ -73,4 +73,4 @@ Third-year Statistics and Data Science major with a History minor, from San Jose
 
 **Content Developer**
 
-Second-year Digital Humanities major from Stockton, California. Murad enjoys fashion, music, and entrepreneurship, and hopes to start his own creative business.
+Murad is a second-year Digital Humanities major from Stockton, California. Murad enjoys fashion, music, and entrepreneurship, and hopes to start his own creative business.
