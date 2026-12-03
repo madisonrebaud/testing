@@ -5,8 +5,6 @@
 
 # Annotated Bibliography
 
-# Annotated Bibliography
-
 The research presented in *Paws for Perspective* builds on
 scholarship examining gender representation, children's
 literature, language, and the ways readers interpret
