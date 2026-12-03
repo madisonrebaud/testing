@@ -1,8 +1,4 @@
 
-{% include navigation.html %}
-
-<link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">
-
 # About the Team
 
 ## Vivienne
