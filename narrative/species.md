@@ -37,19 +37,42 @@ Figures 3 and 4 zoom out. The first groups animals into broad classes, and the s
 
 
 ## Key Findings
+**The male default appears across most animal species. **
 
-**Biology matters more than size.** Birds are near parity, reptiles and fish almost all male. Birds are the only group close to even (48% she/her). Reptiles, amphibians and dinosaurs (13%) and fish and marine mammals (14%) are overwhelmingly male (p < 0.001). Size alone shows little pattern. Medium animals are slightly more male, but the size differences are not statistically significant (p = 0.12). 
+Across the ten most frequently represented species, he/him is more common than she/her for nine of them. The imbalance is especially pronounced among foxes (89.47% he/him), dogs (80.49%), and elephants (78.95%). Birds are the exception: 51.35% of bird characters are referred to with she/her, compared with 43.24% referred to with he/him.
 
-**Only one animal flips the default.** Birds are the one group in Figure 1 where female characters outnumber male ones. The class-level chart shows the same thing: birds are the only broad class near parity, while fish and marine mammals and reptiles, amphibians and dinosaurs skew heavily male.
+This suggests that the male default is widespread, but not universal. Rather than treating all animal characters as one group, comparing individual species reveals where the imbalance is strongest and where it begins to break down.
 
-**"It" is rare.** Even for animals with no obvious gender, books rarely use "it." It appears mainly for birds, elephants, cats and the smallest creatures, and it never rivals "he" or "she." Authors almost always choose a gendered pronoun, and the choice leans male.
+**Birds stand apart from other animal groups.**
 
+When we combine individual species into broader animal classes, birds remain the closest to an even distribution of pronouns. Fish and marine mammals, land mammals, insects and invertebrates, and reptiles, amphibians, and dinosaurs all show a stronger preference for he/him.
 
+The pattern suggests that pronoun representation differs across animal classes, although the categories do not explain why those differences exist. Birds are particularly interesting because they are the only one of the ten most frequent species in which she/her outnumbers he/him.
+
+**Size does not appear to explain much of the variation.**
+
+Unlike species and animal class, size shows relatively little variation in pronoun representation. He/him remains the most common pronoun across tiny, small, medium, and large animals. Although medium-sized animals have a slightly higher he/him share, the differences between size categories are not statistically significant in our analysis (p = 0.12).
+
+This suggests that an animal's size alone does not explain how authors assign pronouns to it.
+
+**Gender-neutral pronouns are uncommon.**
+
+Across the species and categories we examine, it is consistently the least-used pronoun. Even when an animal's gender may not be obvious, authors generally choose he/him or she/her rather than a gender-neutral alternative.
+
+This is important because it suggests that animal characters are rarely left linguistically ungendered. Instead, authors often make a gender choice, and that choice tends to favor he/him.
 
 ## Interpretation
 
-The male default is not the same across all animals. Instead, it seems to shift depending on how we already think about different species. The Pudding's analysis of this same dataset found similar differences between animals, and our results support that pattern (Walsh).
+He/him remains the dominant pronoun across nearly every animal category we examine. Even though birds offer an exception, the broader pattern suggests that children's books frequently assign gender to animal characters in ways that favor masculine pronouns.
 
-Why might some animals be more strongly associated with one gender than others? Researchers Martje Wijers and Anna Mihlic offer one possible explanation in their 2026 study of gender in translated children's books. They found that cultural stereotypes and a character's individuality can influence whether translators assign it a masculine or feminine identity (84–99). This could help explain why familiar animals, like the clever fox or loyal dog, may come with established gender associations. Birds, on the other hand, may be more likely to be associated with femininity because they are often portrayed as gentle, small, or domestic. While our data cannot confirm why these associations exist, it suggests that the way we imagine different animals may influence how authors assign them gender.
+Researchers have identified a similar tendency in how people interpret animals whose gender is not explicitly established. In their study of what they call the "Animal = Male Hypothesis," Jennifer Lambdin and her coauthors found that both children and adults were more likely to assume that gender-neutral stuffed animals were male (471–82). This suggests that the male imbalance in children's books may reflect more than the decisions individual authors make. Readers may already approach unfamiliar or ungendered animals with an expectation that they are male.
 
-This pattern also connects to a larger history of gender imbalance in children's literature. In their study of twentieth-century children's books, sociologist Janice McCabe and her colleagues found that male characters were especially overrepresented among animal protagonists (197–226). Researchers Jackie F. K. Lee and Andy C. O. Chin found a similar pattern in early reading books: while human characters were relatively balanced, animal characters were disproportionately male (52–61). Our findings build on this research by showing that the imbalance is not consistent across every species. Some animals are overwhelmingly referred to as "he," while others show a much stronger female presence. In other words, looking at animals as one category can hide important differences between them.
+Other research suggests that this assumption can carry into the experience of reading. In their study of picture-book characters, Judy DeLoache and her coauthors found that mothers frequently referred to gender-neutral bears as boys (163–78). Jennifer Lindsay similarly found that people tended to interpret visually neutral characters in children's books as male, even when their illustrations did not provide clear gender information (119–43). Together, these studies offer one possible explanation for our findings: when a character's gender is ambiguous, both authors and readers may be more likely to default to masculine pronouns.
+
+This tendency is especially important because animal characters are often treated as separate from human gender representation. However, research suggests that the imbalance can be even greater among animal characters. Sociologist Janice McCabe and her colleagues found that male characters were particularly overrepresented among animal protagonists in twentieth-century children's books (197–226). Jackie F. K. Lee and Andy C. O. Chin also found that while human characters in early readers were relatively balanced, animal characters were disproportionately male (52–61). Our findings build on this scholarship by showing that the imbalance is not identical across every species. Foxes, dogs, and elephants are especially male-dominated, while birds show a different pattern.
+
+Why might birds be different? One possibility is that cultural associations surrounding particular animals influence how readers and authors imagine them. Martje Wijers and Anna Mihlic found that cultural stereotypes and a character's individuality can influence gender assignment in translated children's literature (84–99). Familiar ideas about animals may therefore shape the pronouns used to describe them. Birds, for example, may be associated with feminine qualities in some stories, while other species may be more commonly imagined as masculine. These are possible explanations rather than conclusions we can draw directly from our dataset: our analysis records pronouns, not the cultural associations or authorial intentions behind them.
+
+The distinction between being assigned a gender and being represented equitably also matters. A greater share of she/her pronouns does not necessarily mean that female characters are portrayed as independent, complex, or free from traditional stereotypes. Likewise, our figures cannot tell us whether characters are given different personalities, activities, or narrative importance based on their gender. They show us who gets called "he," "she," or "it," but not the full stories those characters inhabit.
+
+Taken together, our findings suggest that the male default is widespread in children's animal literature, but its strength depends on the species being represented. The pattern becomes less pronounced among birds and changes very little across size categories. Looking at these differences helps us move beyond simply counting male and female characters to ask a larger question: why do some animals seem to come with a gender already attached?
