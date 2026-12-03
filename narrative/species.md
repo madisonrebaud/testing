@@ -11,7 +11,7 @@ Think about the last time someone pointed out a dog on the sidewalk. It’s easy
 
 ## What Does the Visualization Show?
 
-This visualization examines how gender representation varies across the top ten most frequent animal species in our dataset. Figure 1 compares the ten most frequent animal groups in our dataset. Each bar shows the share of that animal's characters called "he/him," "she/her," or "it."
+Figure 1 compares pronoun representation across the ten most frequent animal categories in our dataset. Each bar shows the share of that animal's characters called "he/him," "she/her," or "it."
 
 <iframe src="https://public.tableau.com/views/GenderRepresentationofAnimalCharactersbySpeciesinChildrensBooks/Sheet1?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Gender Representation of Animal Characters by Species in Children's Books"></iframe>
 
