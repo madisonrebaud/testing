@@ -27,7 +27,7 @@ Paws for Perspective starts with that distinction between the words on the page 
 
 ---
 
-#### Explore the Research
+## Explore the Research
 
 <div class="explore-grid">
 
