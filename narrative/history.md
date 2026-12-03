@@ -26,7 +26,7 @@ To evaluate these historical trajectories, our underlying dataset (compiled by W
 
 In this sample, the chart does not show a steady increase in “she/her” representation into the 21st century. The plotted share appears higher in parts of the 1980s and 1990s than in later decades. Because the chart summarizes selected books, this pattern should be interpreted as a finding about this sample rather than all children’s literature.
 
-Visualizing this metric as a time series highlights that modern 21st-century publishing has failed to sustain the upward momentum of the late 20th-century, confirming that contemporary children’s animal books are no more likely to feature female characters than those published 30 years ago.
+The time series makes changes across publication years easier to see. It describes the books in our sample; by itself, it cannot establish why representation changed or whether the same pattern holds across all children’s publishing.
 
 These findings directly align with and expand upon foundational research in children's media:
 * **Janice McCabe et al.**observed that male animals appeared as central characters far more often than female animals throughout 20th-century picture books (216–17).
