@@ -1,8 +1,5 @@
 
 
-{% include navigation.html %}
-<link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">
-
 # Annotated Bibliography
 
 The research presented in *Paws for Perspective* builds on
