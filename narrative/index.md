@@ -1,7 +1,3 @@
-layout: default
-title: The Narrative
----
-
 <link rel="stylesheet" href="{{ '/assets/css/project.css' | relative_url }}">
 <style>
   /* Match the original card look: no underline, regular-weight titles */
