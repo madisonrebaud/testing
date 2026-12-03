@@ -1,36 +1,65 @@
 ---
 layout: default
-title: Data critique
+title: Data Critique
 ---
 
-# Data critique
+# Data Critique
 
-A “she/her” entry for Duck in *Little Bear* tells us that the story identifies Duck as female. It does not record who made the birthday soup, how Duck was drawn, or whether a child remembered her afterward. Those differences shaped how we read the files behind this project.
+## Overview
 
-## What the records contain
+The datasets we are working with are kids-book-animals.csv and survey-animal-stories.csv from the “Bears Will Be Boys” dataset on the Pudding GitHub page. The kids-book-animals data includes the book title, animal, animal group, pronoun, author, publication year and decade, publisher, ISBN, Goodreads link, description, cover image, rating count, average rating, and review count. This dataset gives us a comprehensive overview of the books. The dataset can illuminate which animals skew male or female in popular picture books (bears, rabbits, and mice skew male; birds, ducks, and cats skew female), whether the male skew shifts across decades, how gender patterns relate to popularity, authorship, and publishers, and the overall ratio: about 66% he/him, 31% she/her, and 2.6% other. The survey-animal-stories.csv includes information from people who participated in the Pudding survey. It has information on the animal shown in the prompt and how participants responded when gendering the creature. This dataset could tell us about people’s natural tendencies regarding gender in animals. What these datasets cannot tell us is why authors chose these genders, how children or parents read the characters, gender in illustrations or in unpronounced animals, non-binary or ambiguous representation beyond a thin “it” category, whether less-rated books look different and anything about causes, since the dataset only describes patterns. 
 
-In Walsh’s book file, one row is an appearance of an animal character in a particular book. The 841 rows have 284 distinct Goodreads links and publication years from 1697 to 2023. Fields identify the animal and its broader group, coded label, title, author, publication information, publisher, ISBN, description, cover link, and Goodreads ratings and reviews. The released labels are “he/him” (556), “she/her” (263), and “it” (22). These counts describe appearances. One recurring character can enter the file through several books.
 
-The survey file contains 1,327 short stories, each with a prompt animal, the response text, and a pronoun field. Respondents could supply their age and gender. The dataset distinguishes “he,” “she,” “it,” “they,” and a missing pronoun. A missing value can mean that somebody wrote a complete story using the animal’s name throughout. The two files therefore encode different kinds of absence. [Walsh’s data and documentation](https://github.com/the-pudding/kids-book-animals/tree/main/static/assets/data).
+Although our dataset allows us to identify patterns in the gender representation of animal characters in children's books, it is important to recognize that datasets are not completely objective or representative. The books selected, information collected, and categories used to organize the data all influence the conclusions we can draw.
 
-## Which books and readers become visible?
+Our dataset contains 841 animal-character records associated with 284 unique Goodreads links, with publication years ranging from 1697 to 2023. While this provides a useful foundation for investigating gender representation in children's literature, several limitations must be considered.
 
-The original researchers looked for popular English-language picture books featuring at least one anthropomorphized animal important to the story. Goodreads visibility, bestseller lists, and a children’s book database helped determine which works were considered. Recent rating counts then helped choose books within each period. Anthologies and animals mentioned only as groups were excluded. A once-popular book that lost its readership could disappear from a historical comparison, while a classic that continues to circulate may contribute several familiar characters.
+## 1. Selection and Representation Bias
 
-Goodreads counts tell us about activity on one platform. They do not measure sales, how many children heard a story, or which books educators selected for a classroom. Likewise, volunteers who saw The Pudding’s survey online cannot stand in for all readers. Respondents received an animal prompt, but they chose whether to volunteer and whether to give demographic information. A random prompt does not make the participants a random sample.
+One limitation of our dataset is the way books were selected. The original researchers focused primarily on popular English-language children's picture books, using sources such as Goodreads, the New York Times bestseller list, and Miami University's Children's Book Database. They also aimed to include approximately 30 books per decade starting in 1950, while adding some older classics. This selection process may introduce popularity bias because less popular, independently published, and culturally underrepresented books are less likely to be included.
 
-## What the categories make visible
+Additionally, the researchers excluded anthologies and collections, such as Grimm's Fairy Tales. Although they used GPT-4o and manual evaluation to identify books featuring animals, the selection process still reflects the limitations of the sources and methods used. Therefore, our findings may not represent children's literature as a whole, but rather a specific selection of popular picture books.
 
-The researchers used textual evidence such as honorifics and family terms as well as pronouns. They avoided assigning a gender from a bow, a name, or an illustration alone. The downloadable book file retains particular kinds of textual identification. Characters known only by name can disappear from the count altogether. The 22 “it” records consequently measure one way of referring to animals. They cannot measure all characters readers might understand as neutral or nonbinary.
+## 2. Gender Classification and Pronouns
 
-The dataset’s ontology determines what can be counted as an animal group, a character, or a gendered appearance. A bird named only as “the bird” may elude our pronoun analysis. A duck who has one line and a bear who carries the entire story each contribute one appearance if they meet the inclusion criteria. Repeated across books, these choices make some kinds of representation easy to compare and leave differences in narrative importance largely invisible. As [D’Ignazio and Klein](references.html#dignazio-klein) argue, examining who or what disappears from data is part of interpreting the result.
+The researchers primarily assigned gender to animal characters based on pronouns and other gender-specific language in the books. However, this method excludes other ways gender may be communicated, such as through illustrations, clothing, and character names. Animals referred to only in groups, such as "the birds," were also excluded, along with animals whose names already indicate biological sex, such as cows, hens, and roosters. These decisions create consistency but limit which characters are represented.
 
-Classification can also change a specific finding. The Pudding’s published species comparison removes repeat appearances and applies a minimum-book threshold. Our character-level count retains repeat appearances. In our full file, cats have 28 “he/him,” 26 “she/her,” and three “it” entries. A difference between our results and a result in the original essay can arise from counting different things ([Walsh](references.html#walsh)).
+The gender categories are also relatively restrictive. Most characters are classified as either he/him or she/her, with a small "other" category that includes characters referred to as "it." This does not fully capture nonbinary or ambiguous gender representation. Additionally, pronouns reflect the language authors use rather than necessarily representing how readers interpret a character's gender.
 
-## What changed during our analysis
 
-Building the species chart made us look more carefully at the size of each group. A single character means more in a group of 19 fox appearances than in 95 bear appearances. Characters can also come from the same book or series. The historical figures describe this collection, and the role and size comparisons depend on classifications our team added. The workbook does not record what a fox actually does in a story.
+## 3. Historical and Geographic Limitations
 
-The book file lacks 38 ISBN values, 33 entries in the decade field, and 11 full publication dates. Publication year is available throughout, which is why we used it for the historical figure and Goodreads links for the book-level count. Mapping publisher names introduced another choice. Using headquarters as our location makes institutional concentration visible while telling us little about where a book was written, read, or set.
+The books in our dataset have publication years ranging from 1697 to 2023, but they are not evenly distributed across this period. Certain decades contain considerably more records than others.
 
-The dataset can support comparisons across animal groups, periods, and writing contexts. Questions about why an author chose a label, how a child interpreted a drawing, or whether female characters had authority in a scene call for different evidence. Our [conclusion](narrative/conclusion.html) returns to one such scene.
+As a result, changes in gender representation over time may reflect differences in the number and types of books included rather than broader historical trends.
+
+Our original dataset also lacks direct information about authors' nationalities, countries of publication, and story settings.
+
+Although we created an additional geographic visualization using publisher headquarters information, headquarters locations do not necessarily indicate where books were written, originally published, or culturally situated.
+
+These limitations make it difficult to draw conclusions about gender representation across different countries and cultures.
+
+## 4. Data Structure and Sample Size
+
+Although our dataset contains 841 animal-character records, these records come from only 284 unique Goodreads links. Since individual books can contain multiple animal characters, some books may contribute more observations than others. This means the records are not necessarily independent, and books with more animal characters may have a greater influence on the overall gender distribution.
+
+The dataset also has uneven representation across animal groups, decades, and publishers, making certain comparisons less reliable. Additionally, there are missing values for 38 ISBNs, 33 decades, and 11 publication dates, which may limit some of our analyses. The survey dataset represents a separate collection of responses and should not be treated as additional book-level observations.
+
+
+## 5. Missing Information and Context
+
+Our dataset does not include important contextual information that could help explain gender representation. For example, we do not know the authors' genders, cultural backgrounds, or intentions when assigning genders to animal characters. We also lack information about the animals' personalities, appearances, and narrative roles. As a result, we cannot determine whether male and female animals are associated with different stereotypes or character roles, such as leadership, bravery, or caregiving.
+
+Other missing information includes book sales, library circulation, reader demographics, and how children or parents interpret these characters. Although Goodreads ratings and review counts provide some indication of popularity, they do not necessarily reflect how widely books are read. Without this additional context, we can identify patterns and associations in gender representation, but we cannot explain why these patterns exist or what effects they may have on young readers.
+
+## 6. Developing Understanding of the Dataset
+
+Throughout the quarter, our understanding of our dataset developed as we went beyond our initial data visualizations and interpreting our findings. We initially focused on identifying the differences in gender representation among animal species throughout the decades, our analysis revealed the importance of considering uneven sample sizes, the classification of characters, and even the sizes of the animal species themselves. Creating the geographic visualization also reveals the distinction between publisher headquarters and the cultural and geographic origins of children's literature. The scope of our conclusion has constantly been reconsidered as our research has revealed so many new patterns and possibilities from our data set that we didn't even consider in the first place.
+
+
+## Conclusion
+
+Overall, these datasets provide a useful foundation for examining gender representation in children's picture books and how people associate gender with different animals. They allow us to identify patterns across animal groups, publication periods, and book characteristics. However, the emphasis on popular English-language books, reliance on pronouns for gender classification, uneven representation, and lack of contextual information limit how broadly we can generalize our findings.
+
+Most importantly, the datasets describe patterns rather than explain their causes or consequences. Recognizing these limitations helps us interpret our results more responsibly and highlights opportunities for future research, such as including more diverse children's literature, examining illustrations and character roles, and studying how children interpret gender in animal characters.
+

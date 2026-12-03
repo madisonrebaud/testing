@@ -5,19 +5,25 @@ title: Introduction
 
 # Introduction
 
-In “Birthday Soup,” a story in Else Holmelund Minarik’s *Little Bear*, Duck comes to visit while Little Bear is making soup for his friends. The narrator calls Duck “she.” Duck’s pronoun earns her a place in a count of female characters. The cooking, planning, and welcoming in this scene belong to Little Bear. A reader who knew only the pronoun totals would miss who does the work ([Minarik](../references.html#minarik)).
+## Research Background
 
-Janice McCabe and her colleagues offer one reason to look closely at animals. They examined 5,618 American children’s books across the twentieth century and found that male characters appeared in central roles about 1.6 times as often as female characters. They found a particularly large disparity among animals ([197, 209–11](../references.html#mccabe)). A shelf full of stories about male wolves and female ducks could have equal numbers of both and still give a child a predictable idea of whom they might meet in the woods.
+Janice McCabe and her colleagues offer one reason to start with animals. They examined 5,618 American children’s books across the twentieth century and found that male characters appeared in central roles about 1.6 times as often as female characters. The largest disparity was among animals (McCabe et al. 197, 209). That made us curious about what happens inside the category “animal.” A bookshelf full of stories about male wolves and female ducks could have equal numbers of each gender and still give a child a fairly predictable idea of who will show up when a story begins in the woods.
 
-## Our research question
+Our project draws on two datasets from Melanie Walsh’s “Bears Will Be Boys” for The Pudding. The first records how picture books refer to animal characters, including pronouns, names, titles, and family relationships. Calling a rabbit “Mother Rabbit,” for example, tells us something about how the story identifies her even if the sentence contains no pronoun. The second dataset records how people continued a short story about an animal. We use the books to study published choices and the survey to see what words people supply when the next sentence is theirs to write.
 
-**How are animal characters gendered through language in popular English-language picture books, and what happens when people tell their own stories about the same animals?** We ask how representation varies across animal groups and ecological roles, how it changes across publication decades, and which publishing institutions the collection represents.
+## Central Research Question
 
-Our project draws on Melanie Walsh and her collaborators’ *Bears Will Be Boys*. Their book file contains 841 character appearances across 284 Goodreads book records dated 1697–2023. A label can come from a pronoun, an honorific, or a family role. Calling a rabbit “Mother Rabbit,” for example, tells us how the story identifies her even in a sentence without a pronoun. The survey asked people to continue a short story without mentioning gender in the instructions. It lets us see the words a storyteller supplies when the next sentence is theirs to write ([Walsh](../references.html#walsh)).
+How are animal characters gendered through pronouns in children’s books, and what patterns emerge across species, time, and other characteristics?
 
-<figure class="research-figure book-example">
-  <img src="{{ '/images/collage/caterpillar.jpg' | relative_url }}" alt="Eric Carle’s green caterpillar stretches across the white cover of The Very Hungry Caterpillar.">
-  <figcaption>The cover introduces a caterpillar by its appetite. Inside the book, Carle calls the character “he.” The difference helps explain why the researchers read the text to code each character. <span class="figure-credit">Cover artwork by Eric Carle. <a href="https://pudding.cool/2025/07/kids-books/">See the interior-page example in Walsh’s essay</a>.</span></figcaption>
-</figure>
+## Supporting Research Questions
 
-These two sources capture different moments in a character’s life. Helen Adam and Laurie Harper found traditional gender portrayals in many books shared at eight early learning centers ([453–54](../references.html#adam-harper)). Two books might sit next to each other all year, yet the one a teacher reads every Friday becomes more familiar. Our records tell us what appears in selected titles. How often a child heard a particular story remains an open question.
+1. Which animal groups are most often called “he” or “she,” and how does that pattern change when we group characters by size or feeding habits?
+2. How did the share of characters called “she” vary across popular English-language picture books published from the 1950s through the 1990s?
+3. When people tell their own stories about the same animals, how do their pronoun choices compare with those in the books?
+   <!-- Confirm these three working questions with the team. -->
+
+## Why This Matters
+
+Which books reach children also matters. Helen Adam and Laurie J. Harper examined picture books frequently read in eight early learning centers in Australia and the United States. Most of the books educators shared portrayed gender in traditional, stereotypical ways (453). Their study puts an ordinary classroom decision into perspective. Two books might sit next to each other for a whole school year, but the one a teacher reads aloud every Friday becomes far more familiar to that class. Our data tell us which characters appear in selected titles. How often a particular child heard those stories is a different question. [Read Adam and Harper’s study]([url](https://link.springer.com/article/10.1007/s13384-021-00494-0)).
+
+Children also hear who gets to do what in a story. In her reading of four Roald Dahl books, Sarah Caré found that male animals often made decisions and set off on adventures while female animals stayed indoors (111). Counting Mrs. Fox gives her a place in the total. To understand her place in the story, we’d also want to know whose idea gets the foxes out of trouble. [Read Caré’s study.]([url](https://papiro.unizar.es/ojs/index.php/misc/en/article/view/8807))
