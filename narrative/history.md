@@ -16,8 +16,6 @@ The dates on this chart refer to when books were published. Walsh’s team used 
 
 ## Key Findings
 
-<iframe src="https://public.tableau.com:9443/views/KidsBookAnimals/FemaleCharactersRepresentationStagnatedat31inthe21stCentury?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" width="100%" height="400" style="border:none;" title="Female Character Representation Stagnated at ~31% in the 21st Century"></iframe>
-
 <iframe src="https://public.tableau.com/views/KidsBookAnimals/FemaleCharactersRepresentationStagnatedat31inthe21stCentury?:embed=yes&:showVizHome=no" width="100%" height="650" style="border:none;" title="Female Characters Representation Stagnated at 31% in the 21st Century"></iframe>
 
 ## Interpretation
