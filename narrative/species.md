@@ -24,12 +24,15 @@ This network visualization shows how different animal categories connect to gend
 *Figure 2: Relationships Between Animal Species and Gender in Children's Books. This network graph illustrates the connections between the ten most frequently represented animal categories and three pronoun categories: "he/him," "she/her," and "it." Most species are connected to both male and female pronouns, while fewer are connected to the gender-neutral pronoun "it." The visualization highlights how gender-neutral representation is less widespread across species, reinforcing the broader pattern of gendered representation observed in Figure 1.*
 
 
-Figures 3 and 4 zoom out. The first groups animals into broad classes, and the second groups them by size. 
-<iframe src="https://public.tableau.com/views/pawsforperspective2/Sheet12?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Groups"></iframe>
-*Figure 3: Pronouns by animal class. The fish and marine mammal category and the reptiles, amphibians, and dinosaurs category each have about 85% “he/him” representation. Birds come closest to parity, with roughly half of bird characters labeled “he/him.”*
-_<iframe src="https://public.tableau.com/views/pawsforperspective3/Sheet13?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Character Sizes"></iframe>
-*Figure 4: Pronouns by animal size. "He/him" leads in every size category, with the smallest animals showing the lowest male share and the most "it" pronouns.*
+Figures 3 and 4 zoom out. The first groups animals into broad classes, and the second groups them by size.
 
+<iframe src="https://public.tableau.com/views/pawsforperspective2/Sheet12?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Groups"></iframe>
+
+*Figure 3: Pronouns by animal class. The fish and marine mammal category and the reptiles, amphibians, and dinosaurs category each have about 85% “he/him” representation. Birds come closest to parity, with roughly half of bird characters labeled “he/him.”*
+
+<iframe src="https://public.tableau.com/views/pawsforperspective3/Sheet13?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="400" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Animal Character Sizes"></iframe>
+
+*Figure 4: Pronouns by animal size. “He/him” leads in every size category, with the smallest animals showing the lowest male share and the most “it” pronouns.*
 
 
 ## Key Findings
