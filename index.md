@@ -7,6 +7,11 @@ title: Narrative
 
 **Is a bear a he, a she, a they, or an it?**
 
+<figure class="wrap-right">
+  <img src="{{ '/images/BrownBear.jpeg' | relative_url }}" alt="The brown bear from Brown Bear, Brown Bear, What Do You See?">
+  <figcaption>Brown Bear, Brown Bear, What Do You See?</figcaption>
+</figure>
+
 When a children's book tells us that "the bear rubbed *his* eyes" or "the mouse tucked in *her* babies," it makes a choice that most readers never notice. *Paws for Perspective* looks at those choices. Using 841 animal characters from about 284 picture books published between 1697 and 2023, we ask which animals get called "he," which get called "she," and which are left as "it." We also look at whether these patterns depend on an animal's species, its role as predator or prey, the decade a book was published, and where its publisher is based.
 
 ---
