@@ -3,7 +3,7 @@
 
 @import "{{ site.theme }}";
 
-$accent: #b5532d;
+$accent: #9e4424;
 $ink: #2b2b2b;
 
 /* ---------- Header with picture collage ---------- */
@@ -211,7 +211,10 @@ $ink: #2b2b2b;
 .main-content h5,
 .main-content h6 { color: $ink; }
 
-.main-content a { color: $accent; }
+.main-content a {
+  color: $accent;
+  text-decoration: underline;
+}
 
 /* ---------- Intro / research question ---------- */
 .big-question {
