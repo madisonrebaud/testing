@@ -11,12 +11,12 @@ A book from the 1950s and a book from the 1990s can sit side by side in a librar
 
 ## Pronouns Across Publication Decades
 
-<!-- Embed the team’s publication-decade chart for 1950 through 1999. -->
+<iframe src="https://public.tableau.com/views/KidsBookAnimals/FemaleCharactersRepresentationStagnatedat31inthe21stCentury?:embed=yes&:showVizHome=no" width="100%" height="650" style="border:none;" title="Female Characters Representation Stagnated at 31% in the 21st Century"></iframe>
+
 The dates on this chart refer to when books were published. Walsh’s team used contemporary Goodreads rating counts to help select roughly thirty books per decade for the original dataset. That gives a book that remained familiar for fifty years a better chance of appearing here than one that was widely read for a few years and then went out of print (Walsh).
 
 ## Key Findings
 
-<iframe src="https://public.tableau.com/views/KidsBookAnimals/FemaleCharactersRepresentationStagnatedat31inthe21stCentury?:embed=yes&:showVizHome=no" width="100%" height="650" style="border:none;" title="Female Characters Representation Stagnated at 31% in the 21st Century"></iframe>
 
 ## Interpretation
 
