@@ -47,9 +47,9 @@
     {% endif %}
 
     <div class="site-header-text">
-      <h1 class="site-title">
+      <div class="site-title">
         <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
-      </h1>
+      </div>
       <p class="site-tagline">{{ site.description }}</p>
     </div>
 
@@ -59,9 +59,11 @@
   {% include navigation.html %}
 
   <!-- Main page content -->
-  <main id="content" class="main-content" role="main">
+  <main id="content" class="main-content" tabindex="-1">
 
     {{ content }}
+
+    {% include chapter-links.html %}
 
     <footer class="site-footer">
       <span class="site-footer-owner">{{ site.title }} &middot; DGTHUM 101</span>

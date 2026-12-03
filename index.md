@@ -1,64 +1,20 @@
 ---
 layout: default
-title: Narrative
+title: Home
 ---
 
 # Paws for Perspective
 
 **Is a bear a he, a she, a they, or an it?**
 
-When a children's book tells us that "the bear rubbed *his* eyes" or "the mouse tucked in *her* babies," it makes a choice that most readers never notice. *Paws for Perspective* looks at those choices. Using 841 animal characters from about 284 picture books published between 1697 and 2023, we ask which animals get called "he," which get called "she," and which are left as "it." We also look at whether these patterns depend on an animal's species, its role as predator or prey, the decade a book was published, and where its publisher is based.
+When a picture book introduces a talking animal, someone has to decide what to call it. Across 841 animal-character records in popular English-language picture books, “he/him” is the most common label. But a reader guessing how a character will be described would do much better with a fox than with a bird.
 
----
+We compare published characters with the animals people imagined when asked to finish a story. We also ask what changes when we count by species, publication period, or publisher, and what a pronoun leaves out about a character’s part in the plot.
 
-## The Gender Behind the Animal
+**[Read the narrative](narrative/index.html)**
 
-Children's books are often among the first places where we encounter stories about the world around us. Even when their characters are animals, these stories can communicate ideas about identity, gender, and social expectations.
+[Explore the data critique](datacritique.html) or [meet the project team](about/team.html).
 
-*Paws for Perspective* investigates how animal characters in children's literature are assigned pronouns, and what those choices might reveal about the ways gender is represented in storytelling.
+## Banner artwork
 
-## Our Research Question
-
-**How are animal characters gendered through pronouns in children's books, and what patterns emerge across species, time, and other characteristics?**
-
-## What We Investigate
-
-Our project explores several connected questions:
-
-**Species and gender**
-
-Are certain animal species more likely to be referred to with particular pronouns?
-
-**Animal roles**
-
-Does the way an animal is categorized—as a predator, prey animal, or omnivore—relate to its pronoun representation?
-
-**Historical patterns**
-
-How has the use of pronouns for animal characters changed across publication periods?
-
-**Publishing geography**
-
-Where are the publishers behind these books headquartered?
-
-**Reader perceptions**
-
-What assumptions do readers bring when interpreting the gender of animal characters?
-
-## Why This Matters
-
-A pronoun can seem like a small detail. But repeated choices in stories can shape how readers imagine characters and understand the world.
-
-By looking closely at animal characters, we can investigate the assumptions that appear in children's literature—even when those assumptions are not explicitly stated.
-
-## Banner Images
-
-The banner shows covers from children's books featuring animal characters:
-[The Very Hungry Caterpillar](https://www.penguinrandomhouse.com/books/558496/all-about-the-very-hungry-caterpillar-by-eric-carle/) ·
-[Where the Wild Things Are](https://www.bbc.com/culture/article/20230522-where-the-wild-things-are-the-best-childrens-book-ever) ·
-[Charlotte's Web](https://elmstreetbooks.com/book/9780063448155) ·
-[Curious George](https://www.amazon.com/Curious-George-Movie-Touch-Feel/dp/0618605878) ·
-[The Rainbow Fish](https://northsouth.com/books/rainbow-fish/) ·
-[Zootopia](https://movies.disney.com/zootopia) ·
-[Pete the Cat](https://www.etsy.com/listing/1220693719/pete-the-cat-decal-its-all-good-pete-the) ·
-[Little Critter]([https://movies.disney.com/zootopia](https://www.goodreads.com/topic/show/22341635-classic-children-s-picture-book-with-a-family-of-brown-grey-hairy-anim))
+The collage brings together book covers, character illustrations, and a film poster. It includes Eric Carle’s [*The Very Hungry Caterpillar*](https://www.penguinrandomhouse.com/books/558496/all-about-the-very-hungry-caterpillar-by-eric-carle/), Maurice Sendak’s [*Where the Wild Things Are*](https://www.bbc.com/culture/article/20230522-where-the-wild-things-are-the-best-childrens-book-ever), E. B. White and Garth Williams’s [*Charlotte’s Web*](https://elmstreetbooks.com/book/9780063448155), [*Curious George*](https://www.amazon.com/Curious-George-Movie-Touch-Feel/dp/0618605878), Marcus Pfister’s [*The Rainbow Fish*](https://northsouth.com/books/rainbow-fish/), and Walt Disney Animation Studios’ [*Zootopia*](https://movies.disney.com/zootopia). The character artwork features James Dean’s [Pete the Cat](https://petethecat.com/pages/bio), Mercer Mayer’s [Little Critter](https://www.littlecritter.com/), and [Mo Willems’s Pigeon and Elephant & Piggie characters](https://www.penguinrandomhouse.com/authors/2282839/mo-willems/).
