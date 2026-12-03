@@ -75,7 +75,7 @@ independently published works may be underrepresented.
 To preserve analytical consistency across decades of publication, strict methodological boundaries and exclusions were established:
 * **Excluded Formats**: Story collections and anthologies (such as *Grimm's Fairy Tales*) were excluded to focus on single picture book narratives [3].
 * **Excluded Animal Categories**: Animals referenced exclusively in plural groups (e.g., "the birds") and species names that indicate biological sex (e.g., cow, hen, rooster, gander) were removed.
-* **Excluded Visual & Implicit Cues**: Character gender was strictly coded from directly articulated pronouns in the text, such as he/him, she/her, and it/they [2, 8]. Non-linguistic indicators, for example, illustrations, character clothing, and names, were intentionally left out [10]. As shown by scholars focusing on visual culture, visual cues can project a "masculine default" even when text remains neutral [9-11].
+* **Excluded Visual Cues**: Excluded Visual Cues: The source dataset records pronouns and other gendered references, including names, titles, and family relationships. For the analyses on this site, we use the dataset’s recorded pronoun field rather than inferring gender from illustrations, clothing, or visual appearance. [10] As scholars of visual culture have shown, visual cues can project a “masculine default” even when text remains neutral [9–11].
 * **Excluded Metadata**: Human characters, author/illustrator personal demographics, and library circulation numbers were excluded from the primary dataset.
 
 ## 2. Processing: How Did We Work With the Data?
