@@ -85,13 +85,11 @@ the information to make comparisons possible.
 
 ### Organizing animal characters
 
-We examined the pronouns associated with animal characters
-and organized them into three broad categories:
-
-- He/him
-- She/her
-- Gender-neutral or other pronouns, including it and they
-
+We grouped the recorded pronouns into three categories for comparison:
+- “he/him”
+- “she/her”
+- “other pronouns,” including “it” and “they”
+  
 Character records were grouped by species (e.g., bear, dog, mouse, bird, rabbit) and pronoun type to track the ratio of masculine default pronouns ('he/him') against feminine ('she/her') and neutral ('it/they') designations across publication decades [3-5, 12, 13].
 
 We then compared these categories across different animal
