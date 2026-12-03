@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | default: "Paws for Perspective — Gender in Animal Literature" }}</title>
+
+  <!-- Studio Riso Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="[suspicious link removed]" rel="stylesheet">
+
+  <style>
+    /* 1. Global Riso Color Palette & Tokens */
+    :root {
+      --background: #f7f3ea;
+      --surface: #ffffff;
+      --surface-container: #efe8d8;
+      --on-surface: #1d2a5a;
+      --primary: #006aa8;
+      --secondary: #ff52b4;
+      --tertiary: #d00074;
+      --accent-yellow: #ffe800;
+
+      --font-headline: 'Archivo', sans-serif;
+      --font-body: 'Work Sans', sans-serif;
+      --font-mono: 'Space Mono', monospace;
+
+      --misregister: 3px 2px 0 rgb(255 82 180 / 0.85);
+      --offset-pink: 4px 4px 0 var(--secondary);
+      --offset-blue: 4px 4px 0 var(--primary);
+      --halftone: radial-gradient(rgb(29 42 90 / 0.07) 1px, transparent 1.2px);
+    }
+
+    /* 2. Page & Halftone Background */
+    body {
+      background-color: var(--background);
+      background-image: var(--halftone);
+      background-size: 6px 6px;
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      line-height: 1.65;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 3. Navigation Header */
+    .site-header {
+      background: var(--surface-container);
+      border-bottom: 2px solid var(--on-surface);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .site-title {
+      font-family: var(--font-headline);
+      font-size: 1.4rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--primary);
+      text-decoration: none;
+      text-shadow: var(--misregister);
+      letter-spacing: -0.02em;
+    }
+
+    .site-nav a {
+      font-family: var(--font-mono);
+      color: var(--on-surface);
+      text-decoration: none;
+      font-weight: 700;
+      margin-left: 1.5rem;
+      font-size: 0.88rem;
+    }
+
+    .site-nav a:hover {
+      color: var(--secondary);
+    }
+
+    /* 4. Container Layout */
+    .container {
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    /* 5. Headings & Typography */
+    h1, h2, h3, h4 {
+      font-family: var(--font-headline);
+      color: var(--on-surface);
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 4vw, 3.5rem);
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--primary);
+      text-shadow: var(--misregister);
+      line-height: 1.05;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      border-bottom: 2px solid var(--on-surface);
+      padding-bottom: 0.5rem;
+      margin-top: 2rem;
+    }
+
+    /* 6. Card Grid (Used in Explore the Research) */
+    .explore-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0;
+    }
+
+    .explore-card {
+      background: var(--surface);
+      border: 2px solid var(--on-surface);
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: var(--offset-pink);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .explore-card:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 6px 6px 0 var(--primary);
+    }
+
+    .explore-card h3 {
+      font-size: 1.2rem;
+      margin: 0 0 0.5rem 0;
+      color: var(--primary);
+    }
+
+    .explore-card p {
+      font-size: 0.95rem;
+      margin: 0 0 1rem 0;
+      flex-grow: 1;
+    }
+
+    .explore-card a {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      color: var(--tertiary);
+      text-decoration: none;
+    }
+
+    .explore-card a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Site Navigation -->
+  <header class="site-header">
+    <a href="{{ '/' | relative_url }}" class="site-title">Paws for Perspective</a>
+    <nav class="site-nav">
+      <a href="{{ '/narrative/' | relative_url }}">Narrative</a>
+      <a href="[suspicious link removed]" target="_blank">GitHub Repo</a>
+    </nav>
+  </header>
+
+  <!-- Page Main Content Container -->
+  <main class="container">
+    {{ content }}
+  </main>
+
+</body>
+</html>
