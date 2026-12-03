@@ -5,16 +5,18 @@ title: About the Team
 
 # About the Team
 
-## Vivienne
+## Olive
 
-<img src="{{ '/images/IMG_0119.JPG' | relative_url }}" alt="Vivienne" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
+<img src="{{ '/images/IMG_4241.jpeg' | relative_url }}" alt="Olive" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
-[LinkedIn](https://www.linkedin.com/in/viviennealandy/)
+[LinkedIn](https://www.linkedin.com/in/olivia-lam-6a056a259/)
 
-**Editor**
 
-Vivienne is a sociology major with a minor in Public Affairs, from Santa Clarita, California. She has been dancing since age five.
+**Project Manager**
 
+Olive is a second-year Statistics & Data Science major with a Film minor. She is from Canada and enjoys sewing.
+
+Her primary role is coordinating the project, organizing team responsibilities, and overseeing the overall research process.
 ---
 
 ## Spoorthi
@@ -25,8 +27,11 @@ Vivienne is a sociology major with a minor in Public Affairs, from Santa Clarita
 
 **Data Specialist**
 
-Spoorthi is a second-year Statistics and Data Science major with a Data Science Engineering minor, from Charlotte, North Carolina. She loves kombucha.
+Spoorthi is a second-year Statistics and Data Science
+major with a Data Science Engineering minor. She is
+from Charlotte, North Carolina, and loves kombucha.
 
+Her primary role is working with the dataset and supporting the data organization and analytical process.
 ---
 
 ## Madison
@@ -37,20 +42,11 @@ Spoorthi is a second-year Statistics and Data Science major with a Data Science 
 
 **Web Designer**
 
-Madison is a third-year Art History major with a French minor, from San Francisco. She enjoys visiting museums.
+Madison is a third-year Art History major with a French
+minor. She is from San Francisco, California, and
+enjoys getting lost in museums.
 
----
-
-## Olive
-
-<img src="{{ '/images/IMG_4241.jpeg' | relative_url }}" alt="Olive" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
-
-[LinkedIn](https://www.linkedin.com/in/olivia-lam-6a056a259/)
-
-**Project Manager**
-
-Olive is a Statistics & Data Science major with a Film minor. Olive enjoys sewing and photography.
-
+Her primary role is contributing to the visual design and presentation of the website.
 ---
 
 ## Anika
@@ -61,10 +57,11 @@ Olive is a Statistics & Data Science major with a Film minor. Olive enjoys sewin
 
 **Data Visualization Specialist**
 
-Anika is a third-year Statistics and Data Science major with a History minor, from San Jose, California.
+Anika is a third-year Statistics and Data Science major
+with a History minor. She is from San Jose, California.
 
+Her primary role is developing the visualizations that communicate the project's findings.
 ---
-
 ## Murad
 
 <img src="{{ '/images/murad.jpg' | relative_url }}" alt="Murad" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
@@ -73,4 +70,42 @@ Anika is a third-year Statistics and Data Science major with a History minor, fr
 
 **Content Developer**
 
-Murad is a second-year Digital Humanities major from Stockton, California. Murad enjoys fashion, music, and entrepreneurship, and hopes to start his own creative business.
+Murad is a second-year Digital Humanities major from
+Stockton, California. He enjoys exploring fashion,
+music, and entrepreneurship, and hopes to start his
+own creative business someday.
+
+His primary role is developing and organizing the written content that supports the project's argument.
+
+## Vivienne
+
+<img src="{{ '/images/IMG_0119.JPG' | relative_url }}" alt="Vivienne" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
+
+[LinkedIn](https://www.linkedin.com/in/viviennealandy/)
+
+**Editor**
+
+Vivienne is a third-year Sociology major with a Public Affairs
+minor. She is from Santa Clarita, California, and has been dancing since she was five.
+
+Her primary role is reviewing and editing the project's written content for clarity, consistency, and quality.
+---
+
+# GenAI Use Disclosure
+In accordance with course methodology standards, our project team discloses the use of Generative AI tools during our research and web design workflow:
+* **Tableau Formatting & Visualization Assistance**: Our team utilized AI assistants specifically for technical, step-by-step guidance on adjusting chart formatting, troubleshooting calculation fields, and fine-tuning visual layout settings in Tableau.
+* **Verification & Evaluation**: All AI-suggested software instructions were manually tested, evaluated, and adapted directly within Tableau by team members to ensure data accuracy and visual clarity before publishing. No generative text models were used to write or replace the team's critical analytical narrative.
+
+---
+
+# Acknowledgments
+
+We would like to thank our instructor, **Dr. Wendy Kurtz**, and teaching
+assistant, **Pietro Santachiara**, in *Introduction to Digital Humanities 101* for their guidance throughout the quarter. We also acknowledge the UCLA Digital Humanities program for providing the academic platform to present this work.
+
+We are also grateful to *The Pudding* and *Polygraph* for
+making their *Bears Will Be Boys* research and datasets available to the public.
+
+Finally, we would like to acknowledge the researchers,
+writers, and scholars whose work informed our understanding
+of gender representation in children's literature.
