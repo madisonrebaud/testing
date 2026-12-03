@@ -3,9 +3,6 @@ layout: default
 title: Reader Perceptions
 ---
 
-{% include navigation.html %}
-<link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">
-
 # Reader Perceptions
 
 ## How Do Readers Perceive Animal Characters?
