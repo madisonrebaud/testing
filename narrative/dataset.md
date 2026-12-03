@@ -3,9 +3,6 @@ layout: default
 title: The Dataset
 ---
 
-{% include navigation.html %}
-<link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">
-
 # The Dataset
 
 ## Where Does the Data Come From?
