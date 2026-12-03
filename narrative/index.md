@@ -27,51 +27,43 @@ Paws for Perspective starts with that distinction between the words on the page 
 <div class="explore-grid">
 
   <div class="explore-card">
-    <h3>01. Introduction</h3>
+    <h3><a href="{{ '/narrative/introduction.html' | relative_url }}">01. Introduction</a></h3>
     <p>Why study the gender of animal characters?</p>
-    <a href="{{ '/narrative/introduction.html' | relative_url }}">Read section →</a>
   </div>
 
   <div class="explore-card">
-    <h3>02. The Dataset</h3>
+    <h3><a href="{{ '/narrative/dataset.html' | relative_url }}">02. The Dataset</a></h3>
     <p>What information are we analyzing?</p>
-    <a href="{{ '/narrative/dataset.html' | relative_url }}">Read section →</a>
   </div>
 
   <div class="explore-card">
-    <h3>03. Species &amp; Gender</h3>
+    <h3><a href="{{ '/narrative/species.html' | relative_url }}">03. Species &amp; Gender</a></h3>
     <p>Does an animal's species influence its assigned pronouns?</p>
-    <a href="{{ '/narrative/species.html' | relative_url }}">Read section →</a>
   </div>
 
   <div class="explore-card">
-    <h3>04. Animal Categories</h3>
+    <h3><a href="{{ '/narrative/categories.html' | relative_url }}">04. Animal Categories</a></h3>
     <p>How does gender representation vary across ecological classifications?</p>
-    <a href="{{ '/narrative/categories.html' | relative_url }}">Read section →</a>
   </div>
 
   <div class="explore-card">
-    <h3>05. Historical Trends</h3>
+    <h3><a href="{{ '/narrative/history.html' | relative_url }}">05. Historical Trends</a></h3>
     <p>Has animal gender representation changed over time?</p>
-    <a href="{{ '/narrative/history.html' | relative_url }}">Read section →</a>
   </div>
 
   <div class="explore-card">
-    <h3>06. Publishing Geography</h3>
+    <h3><a href="{{ '/narrative/geography.html' | relative_url }}">06. Publishing Geography</a></h3>
     <p>Where are the publishers behind these books located?</p>
-    <a href="{{ '/narrative/geography.html' | relative_url }}">Read section →</a>
   </div>
 
   <div class="explore-card">
-    <h3>07. Reader Perceptions</h3>
+    <h3><a href="{{ '/narrative/readers.html' | relative_url }}">07. Reader Perceptions</a></h3>
     <p>How do people assign gender to animals?</p>
-    <a href="{{ '/narrative/readers.html' | relative_url }}">Read section →</a>
   </div>
 
   <div class="explore-card">
-    <h3>08. Conclusion</h3>
+    <h3><a href="{{ '/narrative/conclusion.html' | relative_url }}">08. Conclusion</a></h3>
     <p>What do these patterns ultimately tell us?</p>
-    <a href="{{ '/narrative/conclusion.html' | relative_url }}">Read section →</a>
   </div>
 
 </div>
