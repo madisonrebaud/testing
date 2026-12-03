@@ -1,9 +1,15 @@
 
+
+---
+layout: default
+title: About the Team
+---
+
 # About the Team
 
 ## Vivienne
 
-<img src="{{ '/assets/images/IMG_0119.jpg' | relative_url }}" alt="Vivienne" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
+<img src="{{ '/images/IMG_0119.JPG' | relative_url }}" alt="Vivienne" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
 [LinkedIn](https://www.linkedin.com/in/viviennealandy/)
 
@@ -15,7 +21,7 @@ Sociology major with a minor in Public Affairs, from Santa Clarita, California. 
 
 ## Spoorthi
 
-<img src="{{ '/assets/images/IMG_0925.jpeg' | relative_url }}" alt="Spoorthi" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
+<img src="{{ '/images/IMG_0925.jpeg' | relative_url }}" alt="Spoorthi" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
 [LinkedIn](https://www.linkedin.com/in/spoorthi-saranu/)
 
@@ -27,7 +33,7 @@ Second-year Statistics and Data Science major with a Data Science Engineering mi
 
 ## Madison
 
-<img src="{{ '/assets/images/IMG_4095.jpeg' | relative_url }}" alt="Madison" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
+<img src="{{ '/images/IMG_4095.jpeg' | relative_url }}" alt="Madison" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
 [LinkedIn](https://www.linkedin.com/in/madison-rebaud-230907300/)
 
@@ -39,7 +45,7 @@ Third-year Art History major with a French minor, from San Francisco. Madison en
 
 ## Olive
 
-<img src="{{ '/assets/images/IMG_4241.jpeg' | relative_url }}" alt="Olive" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
+<img src="{{ '/images/IMG_4241.jpeg' | relative_url }}" alt="Olive" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
 [LinkedIn](https://www.linkedin.com/in/olivia-lam-6a056a259/)
 
@@ -51,7 +57,7 @@ Statistics & Data Science major with a Film minor, graduating in 2029. Olive is 
 
 ## Anika
 
-<img src="{{ '/assets/images/Update headshot.jpg' | relative_url }}" alt="Anika" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
+<img src="{{ '/images/Updated headshot.jpg' | relative_url }}" alt="Anika" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
 [LinkedIn](https://www.linkedin.com/in/anika-chatradhi/)
 
@@ -63,7 +69,7 @@ Third-year Statistics and Data Science major with a History minor, from San Jose
 
 ## Murad
 
-<img src="{{ '/assets/images/murad.jpg' | relative_url }}" alt="Murad" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
+<img src="{{ '/images/murad.jpg' | relative_url }}" alt="Murad" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
 
 [LinkedIn](https://www.linkedin.com/in/muradcajee/)
 
