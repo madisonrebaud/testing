@@ -3,9 +3,6 @@ layout: default
 title: Publishing Geography
 ---
 
-{% include navigation.html %}
-<link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">
-
 # Publishing Geography
 
 ## Where Are Children's Books Published?
