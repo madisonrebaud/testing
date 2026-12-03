@@ -18,6 +18,8 @@ The dates on this chart refer to when books were published. Walsh’s team used 
 
 <iframe src="https://public.tableau.com:9443/views/KidsBookAnimals/FemaleCharactersRepresentationStagnatedat31inthe21stCentury?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" width="100%" height="400" style="border:none;" title="Female Character Representation Stagnated at ~31% in the 21st Century"></iframe>
 
+<iframe src="https://public.tableau.com/views/KidsBookAnimals/FemaleCharactersRepresentationStagnatedat31inthe21stCentury?:embed=yes&:showVizHome=no" width="100%" height="650" style="border:none;" title="Female Characters Representation Stagnated at 31% in the 21st Century"></iframe>
+
 ## Interpretation
 
 McCabe and colleagues found that male animals still appeared as central characters more often than female animals in the 1990s (216–17). A later study by Kennedy Casey and her colleagues found that the share of male protagonists fell between 1960 and 2020, although male leads still outnumbered female leads near the end of that period (7). A gap can shrink and still be visible on the shelf. Our chart counts animal characters, including those in supporting roles. If a decade introduced more female characters, one question worth asking is how many of them got a story of their own. [Read Casey and colleagues’ study]([url](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0260566)).
