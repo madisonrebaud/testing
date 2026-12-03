@@ -17,7 +17,7 @@ title: About the Team
 Olive is a second-year Statistics & Data Science major with a Film minor. She is from Canada and enjoys sewing.
 
 Her primary role is coordinating the project, organizing team responsibilities, and overseeing the overall research process.
----
+
 
 ## Spoorthi
 
@@ -32,7 +32,7 @@ major with a Data Science Engineering minor. She is
 from Charlotte, North Carolina, and loves kombucha.
 
 Her primary role is working with the dataset and supporting the data organization and analytical process.
----
+
 
 ## Madison
 
@@ -47,7 +47,7 @@ minor. She is from San Francisco, California, and
 enjoys getting lost in museums.
 
 Her primary role is contributing to the visual design and presentation of the website.
----
+
 
 ## Anika
 
@@ -61,7 +61,7 @@ Anika is a third-year Statistics and Data Science major
 with a History minor. She is from San Jose, California.
 
 Her primary role is developing the visualizations that communicate the project's findings.
----
+
 ## Murad
 
 <img src="{{ '/images/murad.jpg' | relative_url }}" alt="Murad" style="width: 160px; height: 160px; object-fit: cover; border-radius: 50%;">
@@ -89,7 +89,7 @@ Vivienne is a third-year Sociology major with a Public Affairs
 minor. She is from Santa Clarita, California, and has been dancing since she was five.
 
 Her primary role is reviewing and editing the project's written content for clarity, consistency, and quality.
----
+
 
 # GenAI Use Disclosure
 In accordance with course methodology standards, our project team discloses the use of Generative AI tools during our research and web design workflow:
