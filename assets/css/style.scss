@@ -413,3 +413,26 @@ body {
 .dropdown-content {
   background: #f7f3ec;
 }
+
+/* Research figures and accessible reading order. */
+.research-figure { margin: 1.4rem 0 1rem; }
+.research-figure iframe { display: block; width: 100%; border: 0; background: #fff; }
+.research-figure img { display: block; max-width: 100%; height: auto; margin-inline: auto; }
+.research-figure figcaption { margin-top: .65rem; color: #394442; font-size: .96rem; line-height: 1.5; }
+.figure-credit { display: block; margin-top: .2rem; font-size: .9rem; }
+.figure-data { margin: .55rem 0 1.5rem; }
+.figure-data summary { color: #354c42; cursor: pointer; font-weight: 700; }
+.figure-data .table-wrap { overflow-x: auto; }
+.figure-data table { font-size: .9rem; border-collapse: collapse; width: auto; margin-top: .6rem; }
+.figure-data caption { color: #394442; text-align: left; font-weight: 700; padding: .4rem 0; }
+.figure-data td, .figure-data th { padding: .3rem .65rem; text-align: right; }
+.figure-data tr > :first-child { text-align: left; }
+.figure-data th { color: #273a32; }
+.reader-network-image { width: min(100%, 32rem); }
+.book-example { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.25rem; }
+.book-example img { width: min(12rem, 100%); margin: 0; }
+.book-example figcaption { flex: 1 1 14rem; margin: 0; }
+.chapter-links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 1.5rem; padding-top: 1.1rem; margin-top: 2rem; border-top: 1px solid #c4cec2; }
+.main-content .chapter-links a { color: #354c42; font-weight: 700; }
+.main-content { color: #414846; }
+@media (max-width: 600px) { .figure-data td, .figure-data th { padding: .25rem .4rem; } }

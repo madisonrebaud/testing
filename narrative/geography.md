@@ -1,26 +1,18 @@
 ---
 layout: default
-title: Publishing Geography
+title: Publishing geography
 ---
 
-# Publishing Geography
+# Publishing geography
 
-## Where Are Children's Books Published?
+Two books can sit side by side on a shelf, carry different publishers’ names, and still trace back to the same building. In our headquarters directory, Aladdin, Atheneum Books for Young Readers, and Margaret K. McElderry Books share a New York address. An imprint is a name under which a publisher releases books. Counting the names in the file gives us a different picture from counting books or independent companies.
 
-Two books can sit side by side on a shelf, carry different publishers’ names, and still trace back to the same building. In our records, Aladdin, Atheneum Books for Young Readers, and Margaret K. McElderry Books all share a New York City address. Each is an imprint, a name under which a publisher releases books. We mapped those names to see how many places are represented on the publishing side of our collection.
+{% include tableau-figure.html number="8" title="Headquarters associated with publisher names in the collection" url="https://public.tableau.com/views/GlobalDistributionofChildrensBookPublisherHeadquarters/HQMap" height="650" caption="The original map uses 117 publisher labels and 17 location labels. Its legend gives 69.2% to the New York label (81 of 117) and 8.5% to London (10 of 117). Brooklyn appears separately. Several publisher names can share a point." credit="Paws for Perspective, using the team’s publisher headquarters directory and Walsh’s book metadata." %}
 
-## Mapping Publisher Headquarters
+{% include geography-table.html %}
 
-<iframe src="https://public.tableau.com/views/GlobalDistributionofChildrensBookPublisherHeadquarters/HQMap?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="650" style="border:none;" title="Global Distribution of Children's Book Publisher Headquarters"></iframe>
+When we count Brooklyn’s two publisher labels as part of New York City, the city accounts for 83 of 117 labels (70.9%). Counting each Goodreads book record once answers a different question. The New York and Brooklyn labels together account for 228 of 284 books (80.3%). Some labels are spelling or imprint variants, so this is a count of names recorded in the source. It would take a separate corporate history to count independent decision-makers.
 
-*Global Distribution of Children's Book Publisher Headquarters. This map visualizes the geographic distribution of 117 publishing imprints across 17 cities. New York City accounts for the largest share, representing 69.2% (81 out of 117) of the publishing imprints and 80.0% of the catalog volume analyzed in the mapping assessment. London follows with 8.5% of imprints. Together, these two cities account for approximately 77.7% of the publishing imprints, highlighting the concentration of publishing headquarters in major Western cities.*
+The animal totals therefore draw heavily on books associated with New York. The map helps identify whose books entered the collection. It cannot tell us whether editors in that city favored a particular pronoun.
 
-## Key Findings
-
-New York City is home to 81 of the 117 imprints (69.2%). Those imprints account for 80.0% of the catalog volume we analyzed. In other words, New York’s share grows when we count the books associated with its imprints. London comes second with 8.5% of imprints. Together, the two cities account for about 78% of the imprints on the map, leaving the remaining 15 cities to share just over a fifth.
-
-## Interpretation and Limitations
-
-That concentration matters when we return to our question about animal pronouns. When we report how often an animal is called “he” or “she” across the collection, books associated with New York imprints contribute heavily to the total. We would need to compare the books themselves before we could say whether pronoun choices differ by publisher or city.
-
-A headquarters address also answers a narrower question than the page title might suggest. It tells us where we located the imprint. It leaves open where the author wrote the story, where a child read it, and whether the publisher occupied that address when the book first appeared. The map helps us describe whose catalog we’re looking at and how far we can reasonably extend our findings.
+The map’s “Essex” label also illustrates the limits of a location field. Its two directory addresses are in Eastbourne and Hove, both in East Sussex. A headquarters location tells us where the team located a publisher when compiling the directory. The author might have written elsewhere, the imprint might have moved, and children can encounter a book far from either place. We next turn to a source in which people chose the words themselves.

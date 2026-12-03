@@ -1,29 +1,22 @@
-
 <nav class="site-navigation" aria-label="Main navigation">
-  <a href="{{ '/' | relative_url }}">HOME</a>
-
+  <a href="{{ '/' | relative_url }}">Home</a>
   <details class="nav-dropdown">
-    <summary>NARRATIVE</summary>
+    <summary>Narrative</summary>
     <div class="dropdown-content">
-      <a href="{{ '/narrative/index.html' | relative_url }}">Narrative Overview</a>
-      <a href="{{ '/narrative/introduction.html' | relative_url }}">Introduction</a>
-      <a href="{{ '/narrative/species.html' | relative_url }}">Species & Gender</a>
-      <a href="{{ '/narrative/categories.html' | relative_url }}">Animal Categories</a>
-      <a href="{{ '/narrative/history.html' | relative_url }}">Historical Trends</a>
-      <a href="{{ '/narrative/geography.html' | relative_url }}">Publishing Geography</a>
-      <a href="{{ '/narrative/readers.html' | relative_url }}">Reader Perceptions</a>
-      <a href="{{ '/narrative/conclusion.html' | relative_url }}">Conclusion</a>
+      <a href="{{ '/narrative/index.html' | relative_url }}">Narrative overview</a>
+      {% for chapter in site.data.chapters %}
+        <a href="{{ chapter.url | relative_url }}"{% if page.url == chapter.url %} aria-current="page"{% endif %}>{{ chapter.title }}</a>
+      {% endfor %}
     </div>
   </details>
-
   <details class="nav-dropdown">
-    <summary>ABOUT & METHODOLOGY</summary>
+    <summary>About &amp; methodology</summary>
     <div class="dropdown-content">
-      <a href="{{ '/about/team.html' | relative_url }}">About the Team</a>
-      <a href="{{ '/about/methodology.html' | relative_url }}">Methodology</a>
+      <a href="{{ '/about/team.html' | relative_url }}">Team and contributions</a>
+      <a href="{{ '/about/methodology.html' | relative_url }}">Project methodology</a>
+      <a href="{{ '/about/methodology.html#acknowledgments-and-ai-use' | relative_url }}">Acknowledgments and AI use</a>
     </div>
   </details>
-
-  <a href="{{ '/datacritique.html' | relative_url }}">DATA CRITIQUE</a>
-  <a href="{{ '/references.html' | relative_url }}">BIBLIOGRAPHY</a>
+  <a href="{{ '/datacritique.html' | relative_url }}">Data critique</a>
+  <a href="{{ '/references.html' | relative_url }}">Bibliography</a>
 </nav>

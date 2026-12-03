@@ -1,0 +1,10 @@
+{% for chapter in site.data.chapters %}
+  {% if page.url == chapter.url %}
+    {% assign previous = forloop.index0 | minus: 1 %}
+    {% assign following = forloop.index %}
+    <nav class="chapter-links" aria-label="Chapter navigation">
+      {% if forloop.first %}<a rel="prev" href="{{ '/narrative/index.html' | relative_url }}">Previous · Narrative overview</a>{% else %}<a rel="prev" href="{{ site.data.chapters[previous].url | relative_url }}">Previous · {{ site.data.chapters[previous].title }}</a>{% endif %}
+      {% if forloop.last %}<a href="{{ '/about/methodology.html' | relative_url }}">Explore the methodology</a>{% else %}<a rel="next" href="{{ site.data.chapters[following].url | relative_url }}">Next · {{ site.data.chapters[following].title }}</a>{% endif %}
+    </nav>
+  {% endif %}
+{% endfor %}
