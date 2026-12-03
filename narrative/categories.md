@@ -24,7 +24,7 @@ We also compared these categories across the four animal-size groups used in our
 ## Findings
 
 <iframe src="https://public.tableau.com/views/pawsforperspective1/Sheet1?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="300" style="border:none;" title="Distribution of Gendered and Neutral Pronouns Across Predator, Prey/Herbivore and Omnivore Animal Characters"></iframe>
-*Figure 4: Pronouns by role. Predators are about 73% "he/him," compared with about 66% for prey and herbivores and about 61% for omnivores and scavengers.*
+*Figure 5: Pronouns by role. Predators are about 73% "he/him," compared with about 66% for prey and herbivores and about 61% for omnivores and scavengers.*
 
 Predators have the strongest male imbalance: approximately 73% of predator characters are referred to as "he," compared with about 66% of prey/herbivores and 61% of omnivores/scavengers. Omnivores and scavengers have the highest share of she/her pronouns, at approximately 37%, while predators have the lowest.
 
@@ -33,7 +33,7 @@ The pattern partly resembles Wood's findings, but there is an important differen
 To explore these differences further, we compared pronoun representation across combinations of animal role and size.
 
 <iframe src="https://public.tableau.com/views/pawsforperspective/Sheet2?:embed=yes&:showVizHome=no&:tabs=no&:toolbar=yes" width="100%" height="500" style="border:none;" title="Share of She/Her Characters Across Combinations of Predator/Prey Role and Animal Size"></iframe>
-*Figure 5: Share of she/her characters by role and size. The lighter the cell, the higher the female share. Medium-sized predators are lowest (16%), and small omnivores or scavengers are highest (45%).*
+*Figure 6: Share of she/her characters by role and size. The lighter the cell, the higher the female share. Medium-sized predators are lowest (16%), and small omnivores or scavengers are highest (45%).*
 
 The results show that the female-pronoun share varies from 16% to 45% across the groups.
 
