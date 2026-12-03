@@ -12,7 +12,7 @@ The decades in between tell a complex story, proving that historical change in p
 
 #### **Pronouns Across Publication Decades**
 
-To evaluate these historical trajectories, our underlying dataset (compiled by Walsh's team at *The Pudding*) sampled roughly 30 popular picture books per decade using contemporary Goodreads rating counts. This methodology ensures that books with enduring multi-decade popularity are captured alongside era=specific bestsellers. The overall dataset spans 1697-2023; this chart focuses on books published from 1950 onward.
+To evaluate these historical trajectories, our underlying dataset (compiled by Walsh's team at *The Pudding*) sampled roughly 30 popular picture books per decade using contemporary Goodreads rating counts. This methodology ensures that books with enduring multi-decade popularity are captured alongside era-specific bestsellers. The overall dataset spans 1697-2023; this chart focuses on books published from 1950 onward.
 
 <iframe src="https://public.tableau.com/views/KidsBookAnimals/FemaleCharactersRepresentationStagnatedat31inthe21stCentury?:embed=yes&:showVizHome=no" width="100%" height="650" style="border:none;" title="Female Characters Representation Stagnated at 31% in the 21st Century"></iframe>
 
