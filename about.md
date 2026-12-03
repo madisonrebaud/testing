@@ -225,9 +225,7 @@ research, analysis, and website.
 Olive is a second-year Statistics & Data Science major with a Film
 minor. She is from Canada and enjoys sewing.
 
-Her primary role is coordinating the project, organizing
-team responsibilities, and overseeing the overall
-research process.
+Her primary role is coordinating the project, organizing team responsibilities, and overseeing the overall research process.
 
 ## Spoorthi
 
@@ -237,8 +235,7 @@ Spoorthi is a second-year Statistics and Data Science
 major with a Data Science Engineering minor. She is
 from Charlotte, North Carolina, and loves kombucha.
 
-Her primary role is working with the dataset and
-supporting the data organization and analytical process.
+Her primary role is working with the dataset and supporting the data organization and analytical process.
 
 ## Anika
 
@@ -247,8 +244,7 @@ supporting the data organization and analytical process.
 Anika is a third-year Statistics and Data Science major
 with a History minor. She is from San Jose, California.
 
-Her primary role is developing the visualizations
-that communicate the project's findings.
+Her primary role is developing the visualizations that communicate the project's findings.
 
 ## Madison
 
@@ -258,8 +254,7 @@ Madison is a third-year Art History major with a French
 minor. She is from San Francisco, California, and
 enjoys getting lost in museums.
 
-Her primary role is contributing to the visual design
-and presentation of the website.
+Her primary role is contributing to the visual design and presentation of the website.
 
 ## Murad
 
@@ -270,19 +265,16 @@ Stockton, California. He enjoys exploring fashion,
 music, and entrepreneurship, and hopes to start his
 own creative business someday.
 
-His primary role is developing and organizing the
-written content that supports the project's argument.
+His primary role is developing and organizing the written content that supports the project's argument.
 
 ## Vivienne
 
 **Editor**
 
-Vivienne is a Sociology major with a Public Affairs
-minor. She is from Santa Clarita, California, and
-has been dancing since she was five.
+Vivienne is a third-year Sociology major with a Public Affairs
+minor. She is from Santa Clarita, California, and has been dancing since she was five.
 
-Her primary role is reviewing and editing the project's
-written content for clarity, consistency, and quality.
+Her primary role is reviewing and editing the project's written content for clarity, consistency, and quality.
 
 ---
 
