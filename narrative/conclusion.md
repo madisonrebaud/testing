@@ -13,7 +13,7 @@ If you pictured a boy at the beginning, what gave you that impression? The openi
 
 The comparison between books and survey stories shows why we kept track of individual animals. For six of the seven groups, “she” accounted for a smaller share of the explicitly gendered entries in the survey. Combining all animals into a single percentage would leave us unable to say which ones followed that pattern or which one departed from it.
 
-<!-- Answer the first two supporting questions with one verified species or category result and one historical result. Include the decade or animal name that makes each answer concrete. -->
+Our other analyses show that pronoun patterns also vary across animal categories and publication periods. “He/him” was more common than “she/her” in nine of the ten most frequent animal categories, with birds as the exception. Predators had the highest share of “he/him” among the ecological categories, while differences by size were not statistically significant in our analysis (p = 0.12). In the historical sample, “she/her” representation was higher in parts of the 1980s and 1990s than in later decades. Our map showed that publisher headquarters in the dataset are concentrated in New York City, but it does not show whether pronoun patterns differ by location.
 
 ## Broader Implications
 
