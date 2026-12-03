@@ -32,6 +32,6 @@ These findings directly align with and expand upon foundational research in chil
 * **Janice McCabe et al.**observed that male animals appeared as central characters far more often than female animals throughout 20th-century picture books (216–17).
 * **Kennedy Casey et al.** noted that while the overall share of male protagonists fell between 1960 and 2020, male leads still substantially outnumbered female leads near the end of that period (7).
 
-As our time-series analysis demonstrates, a gender gap can shrink over select decades and yet remain stubbornly visible on the shelf today. [Read Casey and colleagues’ study]([url](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0260566)).
+As our time-series analysis demonstrates, a gender gap can shrink over select decades and yet remain stubbornly visible on the shelf today. [Read Casey and colleagues’ study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0260566).
 
 While McCabe and colleagues documented persistent male dominance across 20th-century picture books, the intervening decades in our trend reveal that comparing the endpoints alone gives a misleading impression of steady progress, as female representation actually peaked in the 1980s and 1990s before declining into 21st-century stagnation.
