@@ -3,9 +3,6 @@ layout: default
 title: Conclusion
 ---
 
-{% include navigation.html %}
-<link rel="stylesheet" href="{{ '/assets/css/navigation.css' | relative_url }}">
-
 # Conclusion
 
 ## What Have We Learned?
