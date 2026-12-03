@@ -7,6 +7,11 @@ title: Reader Perceptions
 
 ## How Do Readers Perceive Animal Characters?
 
+<figure class="wrap-right">
+  <img src="{{ '/images/raccoon.jpeg' | relative_url }}" alt="The raccoon from The Kissing Hand">
+  <figcaption>The Kissing Hand</figcaption>
+</figure>
+
 Jennifer Lindsay asked 122 undergraduates to write stories based on illustrations of picture-book characters. When an image was intended to be neutral, participants were more likely to describe the character as male ([Lindsay 119]([url](https://link.springer.com/article/10.1007/s12147-022-09309-7))). That finding made us wonder what happens when even the illustration is gone. In the storytelling survey we analyzed, we know what kind of animal is heading to the river, but we never see its face or its clothes.
 
 ## Survey Methodology
