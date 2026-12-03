@@ -182,9 +182,7 @@ them.
 
 **Spatial visualization**
 
-We map publishing headquarters to examine the geographic
-concentration of publishing imprints represented in
-our research. Grounded in critical cartography (J.B. Harley; David Turnbull), our spatial visualization demonstrates how cartographic design reveals institutional power - exposing how **69.2% of publishing imprints (81 out of 117)** are concentrated in New York City, reinforcing centralized editorial standards.
+We map publisher headquarters to examine the geographic concentration of the imprints represented in our research. The map shows that **69.2% of the imprints (81 out of 117)** are associated with New York City. It shows where those publishers are headquartered, but does not establish how editorial standards are set. Our interpretation draws on critical cartography, including the work of J. B. Harley and David Turnbull.
 
 **HTML, CSS, and GitHub Pages**
 
