@@ -9,7 +9,7 @@ title: Narrative
 
 <section class="home-hero" markdown="1">
 
-<div class="home-hero-copy">
+<div class="home-hero-copy" markdown="1">
 
 # Paws for Perspective
 
