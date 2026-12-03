@@ -52,6 +52,10 @@ Our dataset does not include important contextual information that could help ex
 
 Other missing information includes book sales, library circulation, reader demographics, and how children or parents interpret these characters. Although Goodreads ratings and review counts provide some indication of popularity, they do not necessarily reflect how widely books are read. Without this additional context, we can identify patterns and associations in gender representation, but we cannot explain why these patterns exist or what effects they may have on young readers.
 
+## 6. Missing Information and Context
+
+Throughout the quarter, our understanding of our dataset developed as we went beyond our initial data visualizations and interpreting our findings. We initially focused on identifying the differences in gender representation among animal species throughout the decades, our analysis revealed the importance of considering uneven sample sizes, the classification of characters, and even the sizes of the animal species themselves. Creating the geographic visualization also reveals the distinction between publisher headquarters and the cultural and geographic origins of children's literature. The scope of our conclusion has constantly been reconsidered as our research has revealed so many new patterns and possibilities from our data set that we didn't even consider in the first place.
+
 
 ## Conclusion
 
