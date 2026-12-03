@@ -34,4 +34,4 @@ These findings directly align with and expand upon foundational research in chil
 
 As our time-series analysis demonstrates, a gender gap can shrink over select decades and yet remain stubbornly visible on the shelf today. [Read Casey and colleagues’ study]([url](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0260566)).
 
-<!-- Add one sentence comparing the team’s actual trend with McCabe and colleagues’ finding. Say whether the intervening decades support the impression given by the endpoints. -->
+While McCabe and colleagues documented persistent male dominance across 20th-century picture books, the intervening decades in our trend reveal that comparing the endpoints alone gives a misleading impression of steady progress, as female representation actually peaked in the 1980s and 1990s before declining into 21st-century stagnation.
