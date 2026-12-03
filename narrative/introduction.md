@@ -23,7 +23,7 @@ How are animal characters gendered through pronouns in children’s books, and w
 ## Supporting Research Questions
 
 1. Which animal groups are most often called “he” or “she,” and how does that pattern change when we group characters by size or feeding habits?
-2. How did the share of characters called “she” vary across popular English-language picture books published from the 1950s through the 1990s?
+2. How did the share of characters referred to as “she” vary across publication years in our historical analysis, which focuses on books published from 1950 onward?
 3. When people tell their own stories about the same animals, how do their pronoun choices compare with those in the books?
 
 ## Why This Matters
