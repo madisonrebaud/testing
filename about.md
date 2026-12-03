@@ -222,8 +222,8 @@ research, analysis, and website.
 
 **Project Manager**
 
-Olive is a Statistics & Data Science major with a Film
-minor (2029). She is from Canada and enjoys sewing.
+Olive is a second-year Statistics & Data Science major with a Film
+minor. She is from Canada and enjoys sewing.
 
 Her primary role is coordinating the project, organizing
 team responsibilities, and overseeing the overall
