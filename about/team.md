@@ -94,7 +94,7 @@ Her primary role is reviewing and editing the project's written content for clar
 # GenAI Use Disclosure
 In accordance with course methodology standards, our project team discloses the use of Generative AI tools during our research and web design workflow:
 * **Tableau Formatting & Visualization Assistance**: Our team utilized AI assistants specifically for technical, step-by-step guidance on adjusting chart formatting, troubleshooting calculation fields, and fine-tuning visual layout settings in Tableau.
-* **Verification & Evaluation**: All AI-suggested software instructions were manually tested, evaluated, and adapted directly within Tableau by team members to ensure data accuracy and visual clarity before publishing. No generative text models were used to write or replace the team's critical analytical narrative.
+* **Verification & Evaluation**: All AI-suggested software instructions were manually tested, evaluated, and adapted directly within Tableau by team members to ensure data accuracy and visual clarity before publishing.
 
 ---
 
