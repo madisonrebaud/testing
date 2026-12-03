@@ -7,7 +7,7 @@ title: Historical Trends
 
 ## How Has Representation Changed Over Time?
 
-A book from the 1950s and a book from the 1990s can sit side by side in a library today. Counting their characters together describes the shelf as a whole, but ordering the books by publication date allows us to ask a crucial question: **Are children's books published in the 21st century more likely to feature female animal characters than those published in the late 20th century?**. 
+A book from the 1950s and a book from the 1990s can sit side by side in a library today. Counting their characters together describes the shelf as a whole, but ordering the books by publication date allows us to ask a crucial question: **Are children's books published in the 21st century more likely to feature female animal characters than those published in the late 20th century?** 
 The decades in between tell a complex story, proving that historical change in publishing rarely follows a simple linear path.
 
 #### **Pronouns Across Publication Decades**
