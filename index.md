@@ -37,6 +37,7 @@ Are certain animal species more likely to be referred to with particular pronoun
 **Animal roles**
 
 Does an animal’s assigned ecological category (a predator, prey/herbivore, or omnivore/scavenger) relate to its pronoun representation?
+
 **Historical patterns**
 
 How has the use of pronouns for animal characters changed across publication periods?
