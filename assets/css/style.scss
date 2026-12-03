@@ -413,3 +413,42 @@ body {
 .dropdown-content {
   background: #f7f3ec;
 }
+/* ---------- Pictures with text wrapping ---------- */
+.wrap-right,
+.wrap-left {
+  width: 220px;
+  margin-top: 0.3rem;
+  margin-bottom: 1rem;
+}
+.wrap-right { float: right; margin-left: 1.5rem; }
+.wrap-left  { float: left;  margin-right: 1.5rem; }
+
+.wrap-right img,
+.wrap-left img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.wrap-right figcaption,
+.wrap-left figcaption {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: #666;
+  text-align: center;
+  margin-top: 0.3rem;
+}
+
+/* Start each new section below the picture, not beside it */
+.main-content h2,
+.main-content hr { clear: both; }
+
+/* On phones: center the picture above the text */
+@media (max-width: 600px) {
+  .wrap-right,
+  .wrap-left {
+    float: none;
+    width: 60%;
+    margin: 0 auto 1rem;
+  }
+}
