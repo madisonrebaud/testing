@@ -24,7 +24,7 @@ To evaluate these historical trajectories, our underlying dataset (compiled by W
 
 #### **Analytical Interpretation**
 
-Overall, this dual line chart disproves the assumption that 21st-century children’s literature features greater gender parity than late 20th-century literature. Rather than demonstrating steady progress toward equality, the continuous trend reveals that female representation peaked decades ago and has since stagnated at a persistent **~2:1 male to female ratio**. 
+In this sample, the chart does not show a steady increase in “she/her” representation into the 21st century. The plotted share appears higher in parts of the 1980s and 1990s than in later decades. Because the chart summarizes selected books, this pattern should be interpreted as a finding about this sample rather than all children’s literature.
 
 Visualizing this metric as a time series highlights that modern 21st-century publishing has failed to sustain the upward momentum of the late 20th-century, confirming that contemporary children’s animal books are no more likely to feature female characters than those published 30 years ago.
 
