@@ -49,12 +49,14 @@ A pronoun can seem like a small detail. But repeated choices in stories can shap
 
 By looking closely at animal characters, we can investigate the assumptions that appear in children's literature—even when those assumptions are not explicitly stated.
 
-## Explore the Project
+## Banner Images
 
-Visit the **Narrative** section to explore our research and findings.
-
-Visit **About & Methodology** to learn about our research process and team.
-
-Visit **Data Critique** to understand the strengths and limitations of our dataset.
-
-Visit the **Bibliography** to explore the academic research informing this project.
+The banner shows covers from children's books featuring animal characters:
+[The Very Hungry Caterpillar](https://www.penguinrandomhouse.com/books/558496/all-about-the-very-hungry-caterpillar-by-eric-carle/) ·
+[Where the Wild Things Are](https://www.bbc.com/culture/article/20230522-where-the-wild-things-are-the-best-childrens-book-ever) ·
+[Charlotte's Web](https://elmstreetbooks.com/book/9780063448155) ·
+[Curious George](https://www.amazon.com/Curious-George-Movie-Touch-Feel/dp/0618605878) ·
+[The Rainbow Fish](https://northsouth.com/books/rainbow-fish/) ·
+[Zootopia](https://movies.disney.com/zootopia) ·
+[Pete the Cat](https://www.etsy.com/listing/1220693719/pete-the-cat-decal-its-all-good-pete-the) ·
+[Little Critter]([https://movies.disney.com/zootopia](https://www.goodreads.com/topic/show/22341635-classic-children-s-picture-book-with-a-family-of-brown-grey-hairy-anim))
