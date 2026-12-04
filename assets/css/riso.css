@@ -90,7 +90,7 @@ body{background-color:var(--background);background-image:var(--halftone);backgro
 .critter svg{display:block;overflow:visible}
 .critter.is-popped{opacity:1;transform:none}
 .explore-card:hover>.critter.is-popped,.critter.is-popped:hover{transform:translateY(-10px) rotate(3deg)}
-.critter.wiggle svg,.walker.wiggle svg{animation:wiggle 600ms ease}
+.critter.wiggle svg{animation:wiggle 600ms ease}
 @keyframes wiggle{0%,100%{transform:rotate(0)}20%{transform:rotate(-12deg)}40%{transform:rotate(10deg)}60%{transform:rotate(-8deg)}80%{transform:rotate(5deg)}}
 .critter-bubble{position:absolute;bottom:100%;left:50%;transform:translateX(-50%) scale(.8);white-space:nowrap;font-family:var(--font-label);
   font-size:.72rem;font-weight:700;background:var(--yellow);color:var(--ink);border:var(--ink-border);border-radius:.5rem;padding:.2rem .6rem;
@@ -108,17 +108,6 @@ body{background-color:var(--background);background-image:var(--halftone);backgro
 .critter.side-r.is-popped:hover{transform:translateX(10px) rotate(90deg)}
 .critter.side-l .critter-bubble,.critter.side-r .critter-bubble{display:none}
 @media (max-width:1300px){.critter.side-l,.critter.side-r{display:none}}
-
-/* Animals that walk along the bottom of the screen as you scroll */
-.walker{position:fixed;left:0;bottom:4px;z-index:40;width:84px;height:78px;cursor:pointer;will-change:transform}
-.walker-inner{display:block;position:relative}
-.walker svg{display:block;overflow:visible}
-.walker.is-walking .walker-inner{animation:bob .32s ease-in-out infinite alternate}
-.walker .foot{transform-box:fill-box;transform-origin:center}
-.walker.is-walking .f1{animation:step .32s ease-in-out infinite alternate}
-.walker.is-walking .f2{animation:step .32s ease-in-out infinite alternate-reverse}
-@keyframes bob{to{transform:translateY(-5px) rotate(3deg)}}
-@keyframes step{from{transform:translateY(0)}to{transform:translateY(-5px)}}
 
 /* Pronoun lab */
 .lab{background:var(--surface-yellow);border:var(--ink-border);border-radius:.5rem;box-shadow:var(--offset-blue);padding:clamp(1rem,2.5vw,1.75rem);margin:2rem 0 3rem}
@@ -142,14 +131,20 @@ body{background-color:var(--background);background-image:var(--halftone);backgro
 .tally-cell span{font-family:var(--font-headline);font-weight:800;color:var(--blue)}
 .lab-summary{margin:1rem 0 0;font-family:var(--font-label);font-size:.85rem}
 
+.inspired{margin-top:3rem;padding:1.25rem 1.5rem;background:var(--surface-yellow);border:var(--ink-border);border-radius:.5rem;box-shadow:var(--offset-blue);font-size:.95rem}
+.main-content .inspired-title{margin:0 0 .5rem;border-top:0;padding-top:0;font-size:1.3rem}
+.inspired p{margin:.5rem 0;max-width:75ch}
+.inspired-list{margin:.5rem 0;padding-left:1.25rem;columns:2;column-gap:2rem}
+.inspired-list li{break-inside:avoid;margin-bottom:.25rem}
+.inspired-note{font-family:var(--font-label);font-size:.8rem;color:var(--ink-soft)}
+@media (max-width:700px){.inspired-list{columns:1}}
 .site-footer{margin-top:2.5rem;padding-top:1rem;border-top:var(--ink-border);font-family:var(--font-label);font-size:.8rem;color:var(--ink-soft)}
 
 @media (max-width:700px){
   .page-grid{padding:1rem}
   .explore-grid{grid-template-columns:1fr}
   .dropdown-content{min-width:0;width:80vw}
-  .site-navigation>.critter:nth-of-type(n+4){display:none}
-  .walker.w2,.walker.w3{display:none}
+  .site-navigation>.critter:nth-of-type(n+3){display:none}
 }
 @media (prefers-reduced-motion:reduce){
   *{transition-duration:.01ms!important;animation-duration:.01ms!important}
